@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-01T05:04:08.835Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "published_at": "2026-11-30T00:00:00.000Z",
+          "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-01T05:04:14.145Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Deprecation] Anthropic Changelog 2026-11-30 [claude-sonnet-4-5-20250929, claude-sonnet-4-5, claude-opus-4-8, v1/organizations/analytics/projects]",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-11-30T00:00:00Z",
+          "summary": "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects . The classic project usage endpoint reports classic projects only. See How metrics are defined .\n\nWe’ve retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude So",
+          "source": "Anthropic Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-01T05:04:18.302Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "published_at": "2026-11-30T17:00:00.000Z",
+          "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "published_at": "2026-11-30T15:00:00.000Z",
+          "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+          "source": "Google Gemini Blog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-01**\n\n今日未检测到 OpenAI、Anthropic 或 Google Gemini 的新增、移除或参数变更模型。重点变化为 Anthropic API 更新，其余为行业与产品动态。\n\n## API 变更\n\n### Anthropic\n\n**Claude Enterprise Analytics API 新增项目用量统计**\nClaude Enterprise Analytics API 的 `GET /v1/organizations/analytics/projects`（Beta）现可报告新版 Projects 体验的每日用量。经典项目用量接口则仅统计经典项目，开发者应根据项目类型选择对应数据口径。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n**Claude Sonnet 4.5 API 型号退役**\nAnthropic 已从 Claude API 退役 `claude-sonnet-4-5-20250929` 和 `claude-sonnet-4-5`，对这两个型号的请求现在都会返回错误。依赖这些型号的应用需要迁移；本次提供的数据未完整显示 Anthropic 推荐的替代型号。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业与产品动态\n\n### OpenAI\n\n**People must remain in control of the future**\nOpenAI 提出一套共享 AI 安全标准的起点，目标是在 AI 能力持续增强时确保人类保有控制权。该内容侧重安全治理方向，未涉及具体模型、参数或 API 调整。\n🔗 https://openai.com/index/people-must-remain-in-control-of-the-future\n\n### Google Gemini\n\n**自主智能体如何重塑软件工程**\nGoogle Antigravity 负责人 Varun Mohan 分享自主智能体与 Gemini 4 对日常软件工程工作的影响。对开发者而言，这反映了 Google 正将智能体能力与 Gemini 模型结合，推动工程流程变化；文章摘要未给出具体 API 或能力指标。\n🔗 https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/\n\n**Search Services History 新增 AI 训练数据控制选项**\nGoogle 正推出一项设置，允许用户选择不将 Search、Maps 和 Shopping 历史用于 AI 训练，同时保留这些历史记录。使用相关 Google 服务的开发者应关注这一数据控制选项可能带来的用户隐私与数据使用预期变化。\n🔗 https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+}
