@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-02",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-02T05:04:24.540Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "published_at": "2026-12-01T16:30:00.000Z",
+          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-02T05:04:35.974Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-01",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-01T00:00:00Z",
+          "summary": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon",
+          "source": "Anthropic Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-02T05:04:42.242Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Deprecation] Google Gemini Changelog 2026-12-01 [gemini-2.5-pro, gemini-3.8-flash, gemini-2.5-flash, gemini-3.5-flash-lite, gemini-2.5-flash-lite, gemini-4-carbon, gemini-4-argon]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-01T00:00:00Z",
+          "summary": "- Gemini 2.5 Pro deprecation and automatic routing: gemini-2.5-pro is deprecated. Effective December 1, 2026, API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at Gemini 3.8 Flash rates. Update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide for breaking API changes.\n- Gemini 2.5 Flash deprecation and automatic routing: gemini-2.5-flash is deprecated. Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gem",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**日期：2026-12-02**\n\n## API 变更与功能发布\n\n### Google Gemini\n**Gemini 2.5 Pro 弃用并自动路由至 Gemini 3.8 Flash**\n自 2026 年 12 月 1 日起，调用 `gemini-2.5-pro` 的请求将自动路由至 `gemini-3.8-flash`，并按 Gemini 3.8 Flash 费率计费。Google 建议开发者更新模型标识，并查阅迁移指南以确认是否存在不兼容的 API 变化；变更标题还列出了其他多个 Gemini 型号，但所提供的摘要未包含其具体迁移细节。\n🔗 https://aistudio.google.com/docs/changelog\n\n### Anthropic\n**Claude Managed Agents 在 Amazon Bedrock 开放测试**\nAnthropic 已在 Amazon Bedrock 推出 Claude Managed Agents beta：AWS 负责运行服务并向用户计费，访问权限由 AWS IAM 控制。使用 Bedrock 的开发者可通过 AWS 侧的管理与权限体系接入该功能，具体能力和限制需查看产品文档。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业新闻\n\n### OpenAI\n**OpenAI 与 AWS 扩大合作，聚焦企业网络防御与 AI 落地**\n双方宣布扩大合作，目标是帮助企业加强网络防御，并推动 AI 投入生产环境。公告摘要未提供具体产品、API 或价格变更，因此开发者目前可将其视为合作方向更新，后续需关注落地方案及服务细节。\n🔗 https://openai.com/index/openai-aws-reinvent-2026\n\n## 模型清单状态\n\n本次检测未报告 OpenAI、Anthropic 或 Google Gemini 的新增、下架或模型参数变更。"
+}
