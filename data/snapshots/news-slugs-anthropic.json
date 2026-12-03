@@ -1,5 +1,6 @@
 {
   "slugs": [
+    "joint-statement-post-quantum-cryptography",
     "ipo-close",
     "anthropic-prices-initial-public-offering",
     "roadshow-launch",
@@ -17,11 +18,11 @@
     "christopher-stubbs-joins-long-term-benefit-trust",
     "attack-surface-reduction",
     "public-benefit-fund",
-    "ecdsa-curve-origins",
-    "designing-efficient-quantum-circuits",
     "ai-expectations-gap",
     "employment-at-anthropic",
     "expectations-for-the-future",
+    "ecdsa-curve-origins",
+    "designing-efficient-quantum-circuits",
     "an-update-on-independent-evaluators",
     "2026-us-midterms",
     "singapore-office-opening",
@@ -37,7 +38,6 @@
     "claude-sonnet-5-5",
     "project-swap",
     "claude-discovers-novel-enzyme-system",
-    "claude-opus-5-5",
     "accenture-embedded-evaluation",
     "claude-mythos-and-fable-5-1",
     "formalizing-fermats-last-theorem",
@@ -59,6 +59,7 @@
     "confidential-draft-s1-sec",
     "series-h",
     "glasswing-initial-update",
+    "exploit-evals",
     "gates-foundation-partnership",
     "pwc-expanded-partnership",
     "claude-for-small-business",
@@ -96,7 +97,6 @@
     "introducing-the-anthropic-economic-advisory-council",
     "detecting-and-countering-malicious-uses-of-claude-march-2025",
     "claude-code-best-practices",
-    "introducing-claude-for-education",
     "strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team",
     "anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam",
     "introducing-anthropic-transparency-hub",
@@ -111,6 +111,6 @@
     "100k-context-windows",
     "partnering-with-scale"
   ],
-  "updated_at": "2026-12-02T05:04:35.973Z",
+  "updated_at": "2026-12-03T05:05:07.700Z",
   "count": 110
 }

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-03",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-03T05:04:52.674Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "published_at": "2026-12-02T20:00:00.000Z",
+          "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "published_at": "2026-12-02T01:05:00.000Z",
+          "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "url": "https://openai.com/business/customer-stories/godaddy",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Momentic builds software tests that adapt as products change",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-03",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-03T00:00:00Z",
+          "summary": "Feature \n\nReleased Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover. Configure custom rules and receive email or webhook notifications when conditions trigger or resolve.\n\nManage rules through the dashboard or the Admin APIs for organizations and projects . Use an organization Admin API key to retrieve notification details for organization-owned and project-owned alerts .",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-03T05:05:07.700Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[security] Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "published_at": "2026-12-02T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-03T05:05:17.794Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-02 [gemini-4-live, gemini-4-live-translate]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-02T00:00:00Z",
+          "summary": "- Gemini 4 Live (gemini-4-live): Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper background reasoning on one endpoint. Omit thinking_level (or set MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live. Set thinking_level to LOW, MEDIUM, or HIGH for multi-step reasoning and asynchronous tool use.\n New capabilities include the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects (de",
+          "source": "Google Gemini Changelog"
+        },
+        {
+          "title": "[Deprecation] Google Gemini Changelog 2026-12-01 [gemini-4-argon, gemini-4-carbon, gemini-4-neon, gemini-2.5-pro, gemini-3.8-flash, gemini-2.5-flash, gemini-3.5-flash-lite, gemini-2.5-flash-lite]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-01T00:00:00Z",
+          "summary": "- Gemini 4 Argon deprecation: gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio. All API requests to gemini-4-argon will automatically route to gemini-4-carbon at Gemini 4 Carbon rates. Both models share the same API schema and rate limits, so existing integrations keep working. Standard, Batch, Flex, and Priority rates also match ($4.00 per 1M input tokens and $20.00 per 1M output tokens on Standard). gemini-4-car",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**日期：2026 年 12 月 3 日**\n\n> **模型发布与参数变更：**今日未检测到 OpenAI、Anthropic 或 Google Gemini 的新模型、模型移除或模型参数变更。以下按厂商整理产品、API 与行业动态。\n\n## OpenAI\n\n### API 变更\n\n**Health alerts：新增错误率与用量监控告警**\nOpenAI 新增 Health alerts，可监控错误率、Prompt Cache 命中率、速率限制使用率及服务层级溢出，并支持自定义触发条件，通过邮件或 Webhook 接收告警及恢复通知。开发者可在控制台或组织、项目级 Admin API 管理规则；获取通知详情需使用组织 Admin API Key。\n🔗 https://developers.openai.com/api/docs/changelog\n\n### 产品与合作\n\n**将 Salesforce 工作流接入 ChatGPT 和 dots**\nOpenAI 与 Salesforce 扩大合作，通过更新后的插件，将销售、营销及营收运营工作流引入 ChatGPT 和 dots。对开发者及企业而言，这意味着可在对话式 AI 场景中使用更多 Salesforce 业务流程；摘要未提供具体接口或上线范围细节。\n🔗 https://openai.com/index/expanding-our-salesforce-partnership\n\n**dots 面向全球 ChatGPT Plus 用户开放**\nOpenAI 宣布 dots 已向全球 ChatGPT Plus 用户开放，可主动处理日常任务，并跨应用协作，覆盖工作与家庭场景。开发者可关注其与应用的连接方式及可用能力，但此次摘要未说明开放的具体接口或集成要求。\n🔗 https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\n\n### 行业与应用动态\n\n**前沿推理模型的业务需求增长**\nOpenAI 经济研究团队分析了企业对前沿推理模型的使用增长，以及不同岗位和能力场景之间的使用差异。对开发者而言，这反映出模型应用正从通用问答扩展到更具体的业务角色；摘要未披露使用量或增长率等数字。\n🔗 https://openai.com/index/the-demand-for-frontier-intelligence\n\n**GoDaddy 将 Daybreak 用于日常安全工作**\nGoDaddy 使用 OpenAI Daybreak 加快代码审查与漏洞分流、强化红队测试，并把安全测试融入产品开发流程。该案例显示 AI 安全工具可覆盖开发周期中的多个环节，但摘要未提供效率提升或检测准确率数据。\n🔗 https://openai.com/business/customer-stories/godaddy\n\n**Momentic 使用 GPT-6.2 Sol 与 GPT-6 Luna 构建自适应测试**\nMomentic 的智能体利用 GPT-6.2 Sol 和 GPT-6 Luna 执行工作流测试、应用缺陷排查及故障诊断，目标是在产品变化时让测试保持适用。对开发团队而言，这类用法有望减少手动测试负担；摘要未提供模型参数或量化效果。\n🔗 https://openai.com/business/customer-stories/momentic\n\n## Anthropic\n\n### 行业与安全动态\n\n**Anthropic 参与后量子密码迁移联合声明**\nAnthropic 发布了关于向后量子密码迁移的联合声明，主题聚焦密码体系向抗量子方案过渡。检测数据未提供正文摘要，因此无法确认参与方、迁移时间表或具体技术建议；关注加密与基础设施的开发者可查看原文了解详情。\n🔗 https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n\n## Google Gemini\n\n### API 与模型更新\n\n**Gemini 4 Live 发布：单一端点支持快速对话与深度推理**\nGemini 4 Live（`gemini-4-live`）上线 Gemini Live API，在同一端点整合快速默认对话与后台深度推理。省略 `thinking_level` 或设为 `MINIMAL` 时，首次音频响应时间较 Gemini 3.8 Live 快 3 倍以上；设为 `LOW`、`MEDIUM` 或 `HIGH` 可启用多步推理与异步工具调用。摘要还提及超过 2,000 种预设语音及 Tier 3 项目的自定义语音复制能力，但原始内容被截断，其他细节未能确认。\n🔗 https://aistudio.google.com/docs/changelog\n\n### 弃用与迁移\n\n**Gemini 多个型号进入弃用名单；Argon 将自动路由至 Carbon**\n变更标题列出 `gemini-4-argon`、`gemini-4-carbon`、`gemini-4-neon`、`gemini-2.5-pro`、`gemini-3.8-flash`、`gemini-2.5-flash`、`gemini-3.5-flash-lite` 和 `gemini-2.5-flash-lite`，但摘要仅提供 Argon 的具体安排：自 2026 年 12 月 15 日起，Argon 将无法在 Google AI Studio 中选择，API 请求会自动路由至 Carbon。Argon 与 Carbon 使用相同 API Schema 和速率限制，标准费率均为每百万输入 Token 4 美元、每百万输出 Token 20 美元；其余型号的弃用时间及迁移方式未在检测摘要中提供，建议核对原文。\n🔗 https://aistudio.google.com/docs/changelog"
+}
