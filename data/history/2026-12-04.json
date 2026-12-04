@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-04T05:03:02.931Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "published_at": "2026-12-03T12:00:00.000Z",
+          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-03",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-03T00:00:00Z",
+          "summary": "Feature \n\nReleased Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-04T05:03:10.374Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-03",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-03T00:00:00Z",
+          "summary": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , ",
+          "source": "Anthropic Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-04T05:03:15.483Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "published_at": "2026-12-03T18:00:00.000Z",
+          "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "published_at": "2026-12-03T17:00:00.000Z",
+          "summary": "Here are Google’s latest AI updates from November 2026",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "published_at": "2026-12-03T14:00:00.000Z",
+          "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-03 [gemini-4-carbon, gemini-4-neon, gemini-4-hydrogen]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-03T00:00:00Z",
+          "summary": "- Mid-conversation system instructions (Public Preview): The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache.\n Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide.",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**日期：2026-12-04**\n\n今日未检测到新模型发布、模型移除或模型参数变更。重点更新集中在 API 与平台功能：Google Gemini 支持对话中途更新指令，OpenAI 推出健康告警，Anthropic 发布 Terraform Provider Beta。\n\n## API 与平台变更\n\n### Google Gemini\n\n**Gemini API 支持对话中途更新系统指令**\nGemini API 的 Interactions API 开始公开预览 `system_input` 步骤，可在对话过程中更新系统指令或工具配置。该功能适用于 Gemini 4 系列的 `gemini-4-carbon`、`gemini-4-neon` 和 `gemini-4-hydrogen`，更新时可保留 prompt cache。\n🔗 https://aistudio.google.com/docs/changelog\n\n**Mid-conversation instructions：保留 prompt cache 更新对话设置**\nGoogle 介绍了在对话进行期间修改系统指令与工具的能力，无需因此使 prompt cache 失效。对于需要动态调整行为或工具集的应用，这有助于减少缓存失效带来的额外开销；具体接口支持以 Interactions API 文档为准。\n🔗 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\n\n### OpenAI\n\n**推出 Health alerts**\nOpenAI 平台新增 Health alerts：当指定指标超出阈值或触发特定事件时，可通过已配置的通知渠道向用户发送提醒。开发者可将其用于监控平台运行状况，并及时发现指标异常。\n🔗 https://developers.openai.com/api/docs/changelog\n\n### Anthropic\n\n**Terraform Provider 进入 Beta**\nAnthropic 推出 Terraform Provider Beta，可将 Claude Platform 资源纳入基础设施即代码管理，涵盖工作区、服务账号、Workload Identity Federation 配置等；也支持 Claude Managed Agents 的代理、环境、保险库和技能等资源。团队可借此统一管理相关资源，具体云平台支持范围需以发布说明为准。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 博客与行业动态\n\n### OpenAI\n\n**How we measure alignment**\nOpenAI 介绍了三类对齐评估方法：静态评测、训练与部署期间的监控，以及对抗性审计，并讨论各自能够揭示的问题与局限。开发者可据此理解，对齐评估不依赖单一测试，而需结合不同阶段的监测与审查。\n🔗 https://openai.com/index/how-we-measure-alignment\n\n### Google Gemini\n\n**Google 汇总 2026 年 11 月 AI 更新**\n这篇文章汇总了 Google 在 2026 年 11 月宣布的 AI 更新，但本次检测数据未提供具体项目、产品或参数细节。关注相关产品的开发者可查看原文，确认是否涉及其所用模型或 API。\n🔗 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/\n\n**Gemini 节日趋势与提示词建议**\n文章围绕 2026 年节日季的礼物购物、旅行规划和厨房替代方案等趋势，提供可尝试的 Gemini 提示词。内容面向 Gemini 应用使用场景，本次数据未显示涉及模型或 API 接口变更。\n🔗 https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+}
