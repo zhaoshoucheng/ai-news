@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-07",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-07T05:02:39.008Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "2026-12-04T16:00:00.000Z",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-04 [v1/organization, v1/organization/service_tier_settings, v1/organization/api_key_settings]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-04T00:00:00Z",
+          "summary": "Feature \n\nv1/organization\n\nv1/organization/service_tier_settings\n\nv1/organization/api_key_settings\n\nUse an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of user-owned project API keys and service account API keys.\n\nManage these settings through the Admin API , the OpenAI CLI , supported OpenAI SDKs , or the OpenAI Terraform provider .",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-07T05:02:45.781Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Anthropic Changelog 2026-12-04",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-04T00:00:00Z",
+          "summary": "File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[announcements] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "published_at": "2026-12-05T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-07T05:02:49.980Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Fix] Google Gemini Changelog 2026-12-04",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-04T00:00:00Z",
+          "summary": "- Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching. See Implicit caching and Zero data retention for details.",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-07**  \n今日未检测到新模型发布、模型下线或模型参数变更；以下为 API、产品及行业动态。\n\n## OpenAI\n\n### API 变更\n**组织管理 Admin API 新增设置管理能力**  \n管理员现在可通过 Admin API 读取和更新组织资料与设置，包括设置显示名称和描述、控制项目可用的可选服务等级，以及管理用户自有项目 API 密钥和服务账户 API 密钥的创建。相关功能也可通过 OpenAI CLI、支持的 SDK 和 Terraform Provider 管理，便于将组织配置纳入自动化流程。  \n🔗 https://developers.openai.com/api/docs/changelog\n\n### 产品与服务\n**加州公共部门可优惠使用 ChatGPT Enterprise**  \n符合条件的加州州级及地方机构可申请 ChatGPT Enterprise，免除每用户月度平台费，并享受用量费用五折优惠。开发者或集成服务商若服务于相关机构，可关注申请报价流程及优惠对项目成本的影响。  \n🔗 https://openai.com/index/expanding-ai-access-california-government\n\n## Anthropic\n\n### API 与安全功能\n**Claude Enterprise 推出 Inference hooks 文件检查测试版**  \nClaude Enterprise 组织可在 beta 阶段使用文件检查：AI 安全服务器能够在成员将文件上传至 claude.ai 前，允许或拒绝特定文件。管理员可据此加强上传内容管控；公告摘要未提供具体配置方式或支持的文件类型。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n### 行业动态\n**Anthropic 与 OpenAI 发布密码学进展联合声明**  \n双方于 12 月 5 日发布关于近期密码学进展的联合声明，表明这一议题正在成为两家公司的共同关注点。当前提供的数据未包含声明正文或具体技术细节，因此尚无法判断其对模型、API 或开发者实践的直接影响。  \n🔗 https://www.anthropic.com/news/joint-statement-cryptography\n\n## Google Gemini\n\n### API 与缓存变更\n**Gemini 4 支持 SSD 持久化隐式缓存**  \nGemini 4 现可将被逐出的隐式缓存前缀存入加密 SSD，最长保留 12 小时，以提高后续请求的缓存命中率，且不额外收取存储费用。获批零数据保留（ZDR）例外的项目仍仅使用内存缓存；开发者需据此评估缓存行为与数据保留要求。  \n🔗 https://aistudio.google.com/docs/changelog"
+}

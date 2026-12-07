@@ -1,5 +1,6 @@
 {
   "slugs": [
+    "joint-statement-cryptography",
     "joint-statement-post-quantum-cryptography",
     "ipo-close",
     "anthropic-prices-initial-public-offering",
@@ -35,7 +36,6 @@
     "cyber-verification-program",
     "claude-frontier-academy",
     "barclays-scales-claude",
-    "claude-sonnet-5-5",
     "project-swap",
     "claude-discovers-novel-enzyme-system",
     "accenture-embedded-evaluation",
@@ -49,6 +49,7 @@
     "rare-disease-research-grants",
     "claude-for-teachers",
     "ben-bernanke",
+    "redeploying-fable-5",
     "claude-science-ai-workbench",
     "project-fetch-phase-two",
     "tcs-anthropic-partnership",
@@ -58,8 +59,8 @@
     "expanding-project-glasswing",
     "confidential-draft-s1-sec",
     "series-h",
-    "glasswing-initial-update",
     "exploit-evals",
+    "glasswing-initial-update",
     "gates-foundation-partnership",
     "pwc-expanded-partnership",
     "claude-for-small-business",
@@ -85,13 +86,13 @@
     "opening-our-tokyo-office",
     "claude-haiku-4-5",
     "enabling-claude-code-to-work-more-autonomously",
-    "a-postmortem-of-three-recent-issues",
     "detecting-countering-misuse-aug-2025",
     "usage-policy-update",
     "offering-expanded-claude-access-across-all-three-branches-of-government",
     "claude-opus-4-1",
     "claude-for-financial-services",
     "introducing-the-anthropic-economic-futures-program",
+    "confidential-inference-trusted-vms",
     "reed-hastings",
     "ai-for-science-program",
     "introducing-the-anthropic-economic-advisory-council",
@@ -104,13 +105,15 @@
     "mou-uk-government",
     "3-5-models-and-computer-use",
     "us-elections-readiness",
-    "contextual-retrieval",
     "model-safety-bug-bounty",
     "anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
     "reflections-on-our-responsible-scaling-policy",
-    "100k-context-windows",
-    "partnering-with-scale"
+    "specific-versus-general-principles-for-constitutional-ai",
+    "studying-large-language-model-generalization-with-influence-functions",
+    "partnering-with-scale",
+    "training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
+    "a-general-language-assistant-as-a-laboratory-for-alignment"
   ],
-  "updated_at": "2026-12-04T05:03:10.373Z",
-  "count": 110
+  "updated_at": "2026-12-07T05:02:45.780Z",
+  "count": 113
 }
