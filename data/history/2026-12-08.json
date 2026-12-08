@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-08T05:02:18.518Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Update] OpenAI Changelog 2026-12-06",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-06T00:00:00Z",
+          "summary": "Update \n\nReleased OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+          "source": "OpenAI Changelog"
+        },
+        {
+          "title": "[Update] OpenAI Changelog 2026-12-02",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-02T00:00:00Z",
+          "summary": "Update \n\nReleased OpenAI Go SDK 4.0 with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs.",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-08T05:02:27.625Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-08T05:02:32.920Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "published_at": "2026-12-07T18:00:00.000Z",
+          "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+          "source": "Google Gemini Blog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-08**\n\n## API / SDK 变更\n\n### OpenAI\n\n**Java SDK 5.0 发布**\nOpenAI 发布 Java SDK 5.0，改进扩展能力并更新运行时依赖；同时新增独立的 Responses API 包，并移除了已退役的 API。使用 Java SDK 的开发者应检查依赖与接口迁移要求，尤其确认旧 API 是否仍被项目调用。  \n🔗 https://developers.openai.com/api/docs/changelog\n\n**Go SDK 4.0 发布**\nOpenAI 发布 Go SDK 4.0，新增对 base64 编码 embeddings 的支持，并改进请求序列化、身份验证和 webhook 验证；同时移除了已退役的 API。Go 项目升级时应重点验证 embeddings 数据处理、认证及 webhook 校验逻辑，并排查对旧接口的依赖。  \n🔗 https://developers.openai.com/api/docs/changelog\n\n## 博客与行业动态\n\n### Google Gemini\n\n**Google 与 Kaggle 推出 AI Evaluation Intensive**\nGoogle 与 Kaggle 将开设为期 5 天的 AI 评估强化课程，目前已开放报名，课程计划于 2027 年 1 月开展。对开发者而言，这是了解 AI 评估方法与实践的学习机会；原文摘要未提供课程大纲或报名截止日期。  \n🔗 https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/\n\n## 本次无相关更新\n\n**Anthropic**：未检测到新模型、模型参数变化、API 变更或博客更新。 OpenAI 与 Google Gemini 本次也未检测到新模型或模型参数变化。"
+}
