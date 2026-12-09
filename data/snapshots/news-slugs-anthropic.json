@@ -1,5 +1,6 @@
 {
   "slugs": [
+    "new-dwarf-planet-hidden-in-public-data",
     "joint-statement-cryptography",
     "joint-statement-post-quantum-cryptography",
     "ipo-close",
@@ -19,11 +20,11 @@
     "christopher-stubbs-joins-long-term-benefit-trust",
     "attack-surface-reduction",
     "public-benefit-fund",
+    "ecdsa-curve-origins",
+    "designing-efficient-quantum-circuits",
     "ai-expectations-gap",
     "employment-at-anthropic",
     "expectations-for-the-future",
-    "ecdsa-curve-origins",
-    "designing-efficient-quantum-circuits",
     "an-update-on-independent-evaluators",
     "2026-us-midterms",
     "singapore-office-opening",
@@ -40,7 +41,6 @@
     "claude-discovers-novel-enzyme-system",
     "accenture-embedded-evaluation",
     "claude-mythos-and-fable-5-1",
-    "formalizing-fermats-last-theorem",
     "improving-alignment-security-efforts",
     "model-hardware-standard-research-preview",
     "investigating-incidents-cybersecurity-evals",
@@ -59,8 +59,8 @@
     "expanding-project-glasswing",
     "confidential-draft-s1-sec",
     "series-h",
-    "glasswing-initial-update",
     "exploit-evals",
+    "glasswing-initial-update",
     "gates-foundation-partnership",
     "pwc-expanded-partnership",
     "claude-for-small-business",
@@ -114,6 +114,6 @@
     "training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
     "a-general-language-assistant-as-a-laboratory-for-alignment"
   ],
-  "updated_at": "2026-12-08T05:02:27.624Z",
+  "updated_at": "2026-12-09T05:06:19.714Z",
   "count": 113
 }

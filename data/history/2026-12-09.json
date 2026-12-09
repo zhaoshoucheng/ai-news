@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-09",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-09T05:06:11.350Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "published_at": "2026-12-08T18:00:00.000Z",
+          "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "published_at": "2026-12-08T08:00:00.000Z",
+          "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "published_at": "2026-12-08T05:00:00.000Z",
+          "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-09T05:06:19.715Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-08",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-08T00:00:00Z",
+          "summary": "Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management .\n\nCompliance API keys restricted to one organization can read more of the Activity Feed . They return sign-ins, sign-outs, and ch",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[Science] A new dwarf planet, hidden in public data",
+          "url": "https://www.anthropic.com/news/new-dwarf-planet-hidden-in-public-data",
+          "published_at": "2026-12-08T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-09T05:06:25.039Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "published_at": "2026-12-08T17:00:00.000Z",
+          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "published_at": "2026-12-08T17:00:00.000Z",
+          "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-08 [gemini-nano-banana-3, gemini-nano-banana-2.1]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-08T00:00:00Z",
+          "summary": "- Managed Agents Dashboard in Google AI Studio: Launched the Managed Agents Dashboard (Observe > Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project. Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files & environment, and verify outbound allowlists and bound credentials in Network & creden",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-09**\n\n## 今日概览\n\n- **模型变更：**未检测到 OpenAI、Anthropic 或 Google Gemini 的新模型、下线模型或现有模型参数变更。\n- **重点平台更新：**Anthropic Centralized Management 正式结束 Beta；Google AI Studio 推出 Managed Agents Dashboard。\n- **其他动态：**OpenAI 发布漏洞响应与客户合作案例；Google 更新 Search 图像功能及 Analytics 的 Gemini 助手。\n\n## API 与平台变更\n\n### Anthropic\n\n**Centralized Management 正式推出，并扩展合规 API 活动记录**\nCentralized Management 已结束 Beta；加入该管理体系且包含 Claude Enterprise 组织的父级组织，可创建跨组织使用的 Admin API key。通过 claude.ai 或 Claude Console 新建的 Admin API key 仍仅适用于单个组织，已有密钥权限不变；受限于单个组织的 Compliance API key 现在可读取更多 Activity Feed 信息，包括登录与登出记录。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n### Google Gemini\n\n**Google AI Studio 推出 Managed Agents Dashboard**\n新面板位于 **Observe > Agents**，可按 Google Cloud 项目查看、配置、触发和调试通过 API 部署的 Gemini Managed Agents。开发者可检查多轮交互、工具调用与 token 用量，管理定时或 Webhook 触发器，并查看工作区文件、网络许可名单及绑定凭据。  \n🔗 https://aistudio.google.com/docs/changelog\n\n## 行业动态与产品更新\n\n### OpenAI\n\n**OpenAI 使用 Codex 协同应对关键软件漏洞**\nOpenAI 介绍了如何借助 Codex 协调漏洞响应、评估软件产品面临的风险，并在补丁发布前测试防御措施。对开发者而言，该案例展示了 AI 编码工具在安全排查和应急协作中的应用方式。  \n🔗 https://openai.com/index/vulnerability-response-with-ai\n\n**Perplexity 结合 OpenAI 模型与 Codex 构建 AI 搜索**\nPerplexity 用户可使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，其工程团队则使用 Codex 和 Daybreak 进行软件开发与安全工作。该案例体现了模型面向终端任务、编码工具面向研发流程的不同用途；数据未提供模型参数或价格变化。  \n🔗 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex\n\n**Millennium 扩大对 OpenAI 产品与工程支持的使用**\nMillennium 根据多年期协议扩大 ChatGPT 和 Codex 的使用范围，OpenAI 工程师也将继续与该投资公司的团队合作。对企业开发者而言，这体现了产品接入与工程协作相结合的企业部署模式；公告未披露新的 API 或模型参数。  \n🔗 https://openai.com/index/millennium-expands-openai-access\n\n### Anthropic\n\n**Anthropic 公布利用公开数据发现新矮行星**\nAnthropic 发布了一项科学发现案例，标题指出研究人员在公开数据中发现一颗新矮行星。提供的摘要未说明所用模型、研究方法或 API，因此目前无法据此判断其对 Claude 开发者的具体技术影响。  \n🔗 https://www.anthropic.com/news/new-dwarf-planet-hidden-in-public-data\n\n### Google Gemini\n\n**Nano Banana 3 图像功能进入 Google Search**\nGoogle Search 开始支持使用 Nano Banana 3 创建和编辑图像，并强调逐步精细编辑与透明背景等功能。该更新面向 Search 产品体验；现有信息未说明 Gemini API 是否同步开放该模型或公布接口参数。  \n🔗 https://blog.google/products-and-platforms/products/search/nano-banana-3-search/\n\n**Google Analytics 的 Ask Advisor 提供 Gemini 对话式分析**\nAsk Advisor 可帮助用户回顾 2026 年业绩，并通过对话式 Gemini 洞察诊断表现，为 2027 年规划提供参考。公告聚焦 Google Analytics 的产品功能，未披露可供外部开发者调用的新 API 或模型参数。  \n🔗 https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/\n\n## 变更优先级提示\n\n本次数据未检测到新模型发布或模型参数调整。开发者可优先关注 Anthropic 管理与合规 API 权限变化，以及 Google AI Studio 中 Managed Agents 的观测和触发器管理能力。"
+}
