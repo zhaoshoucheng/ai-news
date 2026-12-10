@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-10",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-10T05:01:48.134Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "published_at": "2026-12-09T18:00:00.000Z",
+          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "published_at": "2026-12-09T16:00:00.000Z",
+          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "published_at": "2026-12-09T09:00:00.000Z",
+          "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-10T05:02:16.734Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-09",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-09T00:00:00Z",
+          "summary": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply . See Custom tools .\n\nYou can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capabilit",
+          "source": "Anthropic Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-10T05:02:49.416Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "published_at": "2026-12-09T22:30:00.000Z",
+          "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+          "source": "Google Gemini Blog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**日期：2026-12-10**\n\n## 模型发布与变更\n今日检测到的 OpenAI、Anthropic 和 Google Gemini 数据中，均未发现新模型、下架模型或现有模型参数变更。\n\n## API 与平台功能\n\n### Anthropic\n\n**Claude Managed Agents 自定义工具新增权限策略；Admin API 支持管理 IP allowlist**  \n自定义工具新增 `auto` 和 `always_ask` 权限策略：前者由服务器检查调用，后者要求逐次批准；应用仍需仅执行获准调用。未配置策略的自定义工具，其 API 响应现在会显示 `always_allow`，使用 `ant apply` 前需更新 `ant`；此外，Admin API 现在支持读取和替换组织的 IP allowlist。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业新闻与博客更新\n\n### OpenAI\n\n**OpenAI 与 Moonshot 加强 ChatGPT 暴力伤害防护**  \n双方将通过聊天内警告和临时暂停账户等措施，更早干预可能导致暴力相关伤害的情况。对开发者而言，这反映了平台安全机制的扩展；相关产品集成应留意安全提示及账户暂停可能带来的用户体验影响。  \n🔗 https://openai.com/index/violence-interventions-in-chatgpt\n\n**Mazda 与 OpenAI 探索用 Astra 改进汽车设计**  \n双方尝试将 AI agent 用于汽车设计，并通过仿真测试碰撞部件、改善空气动力学，为后续研发提供参考。这一案例展示了 AI agent 与工程仿真结合的应用方向，但未披露模型、API 或可直接接入的开发者功能变更。  \n🔗 https://openai.com/index/mazda-openai-automotive-design-astra\n\n**OpenAI 发布 AI 查询能耗、水耗与排放估算研究**  \nOpenAI 介绍了估算 ChatGPT 和 Codex 查询所消耗能源、水资源及产生排放的研究，并说明了方法与局限。该内容可供评估 AI 使用的资源影响时参考，但当前摘要未提供具体数值，不应据此推算单次调用成本或环境影响。  \n🔗 https://openai.com/index/how-much-water-and-electricity-does-ai-use\n\n### Google Gemini\n\n**Google AI Ultra 订阅可用于多种编程 agent**  \n符合条件的编程 agent 可使用 Google AI Ultra 计划及 Gemini 4，包括 Amp、Vercel 的 `fx`、Hermes Agent、OpenClaw、OpenCode 和 Pi 等。开发者可关注订阅资格与所用工具的接入方式；此次信息未说明 Gemini API 的模型参数或计费变更。  \n🔗 https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+}
