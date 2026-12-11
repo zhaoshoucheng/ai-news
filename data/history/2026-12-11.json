@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-11T05:02:44.214Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "published_at": "2026-12-10T15:00:00.000Z",
+          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Additional privacy information for Australian users",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "published_at": "2026-12-10T12:00:00.000Z",
+          "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "published_at": "2026-12-10T08:00:00.000Z",
+          "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-11T05:02:57.402Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Anthropic Changelog 2026-12-10",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-10T00:00:00Z",
+          "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags .\n\nThe API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full ",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[announcements] Updating the alignment and AI R\\u0026D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "published_at": "2026-12-10T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-11T05:03:04.155Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "New updates to SynthID Detector",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "published_at": "2026-12-10T17:00:00.000Z",
+          "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-10 [gemini-transcribe-1, gemini-3.5-transcribe, gemini-transcribe-live-1, gemini-3.5-transcribe-live, gemini-omni-1.1-flash, gemini-omni-1.2-flash]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-10T00:00:00Z",
+          "summary": "- Gemini Transcribe 1 (gemini-transcribe-1): Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe. Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing (source_text). Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**日期：2026 年 12 月 11 日**\n\n> 今日未检测到 OpenAI、Anthropic 或 Google Gemini 的模型新增、移除或既有模型参数变更。以下整理近期发布的模型、API 及行业动态。\n\n## Google Gemini\n\n### 新模型与 API\n\n**Gemini Transcribe 1 发布**\nGoogle 发布 Gemini Transcribe 1（`gemini-transcribe-1`），可通过 Interactions API 和 `generateContent` API 使用，并可作为 `gemini-3.5-transcribe` 的直接升级。它支持最长 8 小时音频、最高 93 种语言、逐词时间戳，以及最多 8 人的说话人识别（最长 15 分钟）；付费档价格较旧模型低 37%，音频输入为每百万 token $1.25、文本输出为 $7.50。\n🔗 https://aistudio.google.com/docs/changelog\n\n### 行业与工具动态\n\n**SynthID Detector 新增 C2PA 验证与 Verify AI API**\nGoogle 更新 SynthID Detector，使其能够检查 C2PA Content Credentials，并推出 Verify AI API。开发者可关注该 API 为 AI 内容来源与凭证核验提供的接入能力；原始信息未说明接口细节或可用范围。\n🔗 https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/\n\n## Anthropic\n\n### API 变更\n\n**Admin API 开放项目标签管理（Beta）**\nAnthropic 的 Admin API 新增 Claude Enterprise 项目标签管理能力，可列出标签键、为标签键添加可选值，并从自有系统设置 claude.ai 项目的标签。该功能目前处于 Beta，可用于分类管理组织的使用量与成本；启用前建议评估其稳定性与适配方式。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n**Message Batch 请求会产生更多追踪 spans**\nAnthropic 说明，处理 Message Batch 中的请求时，API 会为请求发出 `anthropic.messages.create` spans；大型批次可能产生大量 spans。开发者应留意可观测性系统的采集量与存储影响；本次提供的变更摘要未完整包含后续配置说明。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n### 行业动态\n\n**更新对齐与 AI 研发风险评估**\nAnthropic 发布公告，主题为更新其 8 月风险报告中的对齐风险与 AI 研发风险评估。所提供的数据未附具体结论或风险等级变化，开发者可阅读原文了解评估更新的实质内容。\n🔗 https://www.anthropic.com/news/risk-report-updates\n\n## OpenAI\n\n### 行业与研究动态\n\n**OpenAI 与 Ligo Biosciences 测试 AI 重建分子结构**\n双方构建了 CryoAnalysisBench，包含 100 项冷冻电镜任务，用于评估 AI 重建分子结构的表现。OpenAI 表示 GPT-6.2 Astra 在部分较简单结构任务上达到专家水平；这显示模型在相关科研任务上的进展，但不代表其已全面达到专家表现。\n🔗 https://openai.com/index/reconstructing-molecular-structures-with-ai\n\n**OpenAI 承诺最高 1 亿美元支持旧金山住房项目**\nOpenAI 将向 Housing Accelerator Fund 提供最高 1 亿美元贷款，目标是推动旧金山停滞的住房项目开工。该消息属于住房与社区投资，不涉及模型或 API 变更。\n🔗 https://openai.com/index/investing-in-san-francisco-housing\n\n### 隐私与政策\n\n**补充澳大利亚用户隐私说明**\nOpenAI 更新面向澳大利亚用户的隐私信息，说明其程序可能如何使用个人信息来管理账户及个性化服务。服务接入方若面向当地用户，应查阅原文并核对自身隐私告知与数据处理说明。\n🔗 https://openai.com/policies/au-privacy-information"
+}

@@ -1,5 +1,6 @@
 {
   "slugs": [
+    "risk-report-updates",
     "new-dwarf-planet-hidden-in-public-data",
     "joint-statement-cryptography",
     "joint-statement-post-quantum-cryptography",
@@ -14,6 +15,7 @@
     "expanding-partnership-gsa",
     "discovering-vulnerabilities-with-claude",
     "s1-sec",
+    "alignment-assessment-ukaisi",
     "donating-agent-skills-to-the-agentic-ai-foundation",
     "open-call-guest-investigators-life-sciences",
     "formal-verification",
@@ -30,13 +32,13 @@
     "singapore-office-opening",
     "redesigning-source-control",
     "distillation-defenses",
+    "investigating-unintended-model-actions",
     "anthropic-cyber-mission",
     "2026-usage-policy-update",
     "genesis-mission-commitment",
     "claude-haiku-5-5",
     "cyber-verification-program",
     "claude-frontier-academy",
-    "barclays-scales-claude",
     "project-swap",
     "claude-discovers-novel-enzyme-system",
     "accenture-embedded-evaluation",
@@ -52,7 +54,6 @@
     "redeploying-fable-5",
     "claude-science-ai-workbench",
     "project-fetch-phase-two",
-    "tcs-anthropic-partnership",
     "claude-corps",
     "dxc-anthropic-alliance",
     "services-track-partner-hub",
@@ -62,7 +63,6 @@
     "exploit-evals",
     "glasswing-initial-update",
     "gates-foundation-partnership",
-    "pwc-expanded-partnership",
     "claude-for-small-business",
     "enterprise-ai-services-company",
     "Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
@@ -81,7 +81,6 @@
     "claude-on-mars",
     "mariano-florentino-long-term-benefit-trust",
     "donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
-    "anthropic-accenture-partnership",
     "anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
     "opening-our-tokyo-office",
     "claude-haiku-4-5",
@@ -90,7 +89,6 @@
     "usage-policy-update",
     "offering-expanded-claude-access-across-all-three-branches-of-government",
     "claude-opus-4-1",
-    "claude-for-financial-services",
     "introducing-the-anthropic-economic-futures-program",
     "confidential-inference-trusted-vms",
     "reed-hastings",
@@ -114,6 +112,6 @@
     "training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
     "a-general-language-assistant-as-a-laboratory-for-alignment"
   ],
-  "updated_at": "2026-12-10T05:02:16.733Z",
-  "count": 113
+  "updated_at": "2026-12-11T05:02:57.401Z",
+  "count": 111
 }
