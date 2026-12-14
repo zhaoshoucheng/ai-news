@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-14",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-14T05:06:56.925Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "published_at": "2026-12-11T19:00:00.000Z",
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-11 [gpt-6.3-astra, GPT-6.3, GPT-6.2, v1/responses, v1/chat/completions]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "Feature \n\ngpt-6.3-astra\n\nv1/responses\n\nv1/chat/completions\n\n GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API, you can send audio directly and ask about speech or other sounds without transcribing the recording first.\n\nSee how to migrate from GPT-6.2 Astra .",
+          "source": "OpenAI Changelog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-11 [gpt-6.3-astra, GPT-6.3, v1/responses]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "Feature \n\ngpt-6.3-astra\n\nv1/responses\n\nUse the video understanding tool ( video_read ) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect. It can revisit a segment to sample more frames or listen to the audio.",
+          "source": "OpenAI Changelog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-11 [gpt-6.3-astra, GPT-6.3, v1/responses]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "Feature \n\ngpt-6.3-astra\n\nv1/responses\n\n Persistent reasoning is now in beta in the Responses API. Give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work, and try another approach.",
+          "source": "OpenAI Changelog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-11 [gpt-6.3-astra-healthcare, gpt-6.1-terra-healthcare, gpt-6-luna-healthcare, GPT-6.3, GPT-6.1, GPT-6, v1/responses]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "Feature \n\ngpt-6.3-astra-healthcare\n\ngpt-6.1-terra-healthcare\n\ngpt-6-luna-healthcare\n\nv1/responses\n\n Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API. When these models use web search , they search a dedicated index of medical sources.",
+          "source": "OpenAI Changelog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-11 [v1/organization/text_watermarking, v1/organization/projects]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "Feature \n\nv1/organization/text_watermarking\n\nv1/organization/projects/{project_id}/text_watermarking\n\nIf your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output. Projects inherit the organization default unless you set a project override .",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-14T05:07:08.005Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Anthropic Changelog 2026-12-11",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects exp",
+          "source": "Anthropic Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-14T05:07:15.995Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Google Gemini Changelog 2026-12-11",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "- Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). See Upcoming Gemini 4 caching and pricing changes for details and how to opt out ahead of time.",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "third_party",
+      "detected_at": "2026-12-14T05:07:19.100Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Artificial Analysis] OpenAI&#x27;s GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task OpenAI&#x27;s GPT-6.3 Astra is",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "🔔 New article published OpenAI&#x27;s GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task OpenAI&#x27;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: GPT-6.3",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "New language model evaluation results available GPT-6.3 Astra (Max) Intelligence Index: 64",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: GPT-6.3",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "New language model evaluation results available GPT-6.3 Astra (Low) Intelligence Index: 43",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: GPT-6.3",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "New language model evaluation results available GPT-6.3 Astra (Medium) Intelligence Index: 57",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: GPT-6.3",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "New language model evaluation results available GPT-6.3 Astra (High) Intelligence Index: 61",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: GPT-6.3",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "New language model evaluation results available GPT-6.3 Astra (Xhigh) Intelligence Index: 62",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: GPT-6.3",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "New language model evaluation results available GPT-6.3 Astra (Persistent) Intelligence Index: 63",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] OpenAI performance results now available GPT-6.3 Astra (Persistent) GPT-6.3 Astr",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-11T00:00:00Z",
+          "summary": "OpenAI performance results now available GPT-6.3 Astra (Persistent) GPT-6.3 Astra (Low) GPT-6.3 Astra (High) GPT-6.3 Astra (Medium) GPT-6.3 Astra (Max) GPT-6.3 Astra (",
+          "source": "Artificial Analysis"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-14**\n\n## 新模型发布\n\n### OpenAI\n\n**GPT‑6.3 Astra 发布**\nOpenAI 推出旗舰模型 GPT‑6.3 Astra，面向高难度工作；官方说明其适用于复杂编码、视觉设计与研究。现可通过 Responses API 和 Chat Completions 调用；本次数据未提供与 GPT‑6.2 Astra 在上下文长度、价格或能力上的具体对比，迁移时可参考官方指南。\n🔗 https://openai.com/index/introducing-gpt-6-3-astra\n\n**GPT‑6.3 Astra：第三方综合评测与成本观察**\nArtificial Analysis 称 GPT‑6.3 Astra 在其 Intelligence Index 中排名第 2，综合分比 Claude Fable 5.2 低 1 分，但每项任务成本约低 4 倍。对开发者而言，这表明它可能在质量与成本之间具有竞争力；具体适用性仍应结合自身任务测试。\n🔗 https://artificialanalysis.ai/changelog\n\n### 第三方评测：GPT‑6.3 Astra 分档结果\n\n**GPT‑6.3 Astra（Max）：Intelligence Index 64**\nArtificial Analysis 公布 Max 档评测分数为 64，是本批 Astra 各档结果中的最高值。选型时可将其作为高推理配置的参考，但该数据未提供具体评测任务拆分。\n🔗 https://artificialanalysis.ai/changelog\n\n**GPT‑6.3 Astra（Low）：Intelligence Index 43**\nLow 档评测分数为 43，明显低于同批公布的 Medium、High、Xhigh、Persistent 和 Max 档。开发者可将其视为成本或延迟优先配置的候选，但数据未附带对应的价格与速度指标。\n🔗 https://artificialanalysis.ai/changelog\n\n**GPT‑6.3 Astra（Medium）：Intelligence Index 57**\nMedium 档 Intelligence Index 为 57，高于 Low 档的 43。该结果可作为中等推理配置的参考；具体质量、成本和时延表现需结合实际 API 测试确认。\n🔗 https://artificialanalysis.ai/changelog\n\n**GPT‑6.3 Astra（High）：Intelligence Index 61**\nHigh 档评测分数为 61，高于 Medium 档的 57。若任务对推理质量要求较高，可将其纳入评估；本条数据未公布额外的资源或价格信息。\n🔗 https://artificialanalysis.ai/changelog\n\n**GPT‑6.3 Astra（Xhigh）：Intelligence Index 62**\nXhigh 档 Intelligence Index 为 62，比 High 档高 1 分。该差距可作为不同推理档位比较的初步参考，但不能单独说明成本或延迟是否值得。\n🔗 https://artificialanalysis.ai/changelog\n\n**GPT‑6.3 Astra（Persistent）：Intelligence Index 63**\nPersistent 档评测分数为 63，接近 Max 档的 64。结合 OpenAI 发布的持久推理 Beta，开发者可关注此配置在长任务中的效果；该评测数据未说明测试时长与成本。\n🔗 https://artificialanalysis.ai/changelog\n\n**GPT‑6.3 Astra：性能结果上线**\nArtificial Analysis 表示已发布 GPT‑6.3 Astra Persistent、Low、High、Medium 与 Max 等配置的性能结果。开发者可据此比较不同配置，但当前摘要未给出具体性能数值，建议查看原始评测页面。\n🔗 https://artificialanalysis.ai/changelog\n\n## API 与功能变更\n\n### OpenAI\n\n**Responses API 支持直接输入音频**\nGPT‑6.3 Astra 可在 Responses API 中接收音频，并直接回答语音或其他声音相关问题，无需先转写录音。此能力可简化音频理解流程，减少应用侧的转写步骤。\n🔗 https://developers.openai.com/api/docs/changelog\n\n**Responses API 新增视频理解工具 `video_read`**\nGPT‑6.3 Astra 可使用 `video_read` 自主选择视频片段进行检查，并可回看片段以采样更多帧或收听音频。开发者可将其用于视频内容分析；接入时需在 Responses API 中使用该工具。\n🔗 https://developers.openai.com/api/docs/changelog\n\n**Responses API 持久推理进入 Beta**\n开发者可为 GPT‑6.3 Astra 指定目标，并允许模型每轮最多运行 24 小时，通过工具检查结果并尝试其他方案。该功能适合长时间、多步骤任务，但目前处于 Beta 阶段，应评估运行时长及工具调用带来的影响。\n🔗 https://developers.openai.com/api/docs/changelog\n\n**GPT‑6 系列新增 Healthcare 配置**\n符合条件的客户现在可在 Responses API 中使用 GPT‑6.3 Astra、GPT‑6.1 Terra 和 GPT‑6 Luna 的 Healthcare 配置；这些配置使用网络搜索时会查询专用医学来源索引。医疗应用接入前应确认客户资格，并验证检索结果是否符合业务要求。\n🔗 https://developers.openai.com/api/docs/changelog\n\n**文本水印配置支持 Admin API 管理**\n具备文本水印访问权限的组织，现在可通过 Admin API Key 读取和更新哪些模型会为输出添加水印。项目默认继承组织设置，也可设置项目级覆盖；开发者需检查现有配置继承关系，避免项目行为发生意外变化。\n🔗 https://developers.openai.com/api/docs/changelog\n\n### Anthropic\n\n**Compliance API 删除项目时会一并删除文件与远程会话**\n新的 Projects 体验中，Compliance API 可删除项目；执行删除时，该项目文件及远程会话也会被删除。依赖这些远程会话继续进行的聊天可能受影响，操作前应导出需要保留的数据。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 参数与定价变更\n\n### Google Gemini\n\n**Gemini 4 提示缓存价格与 TTL 将于 2027 年 1 月 12 日调整**\n自 2027 年 1 月 12 日起，所有 Gemini 4 模型的缓存写入费用将调整为对应服务层级基础输入价格的 **1.25 倍**；缓存读取的 **95% 折扣（0.05 倍）**将适用默认至少 **5 分钟 TTL**。开发者应重新估算缓存写入成本，并确认现有缓存策略是否需要调整；官方说明也提供提前退出选项。\n🔗 https://aistudio.google.com/docs/changelog\n\n## 行业与应用案例\n\n### OpenAI\n\n**Mozilla 使用 GPT‑6 Cyber 在约三周内发现 146 个 Firefox 漏洞**\nMozilla 表示，使用 GPT‑6 Cyber 测试约三周后发现 146 个 Firefox 漏洞；浏览器工程师仍会评估发现结果，并在漏洞修复发布前进行审查。该案例展示模型可辅助安全测试，但也说明漏洞确认与修复审核仍需人工参与。\n🔗 https://openai.com/business/customer-stories/mozilla-firefox-security"
+}
