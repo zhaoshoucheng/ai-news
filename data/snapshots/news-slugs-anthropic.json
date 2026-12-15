@@ -22,11 +22,11 @@
     "christopher-stubbs-joins-long-term-benefit-trust",
     "attack-surface-reduction",
     "public-benefit-fund",
+    "ecdsa-curve-origins",
+    "designing-efficient-quantum-circuits",
     "ai-expectations-gap",
     "employment-at-anthropic",
     "expectations-for-the-future",
-    "ecdsa-curve-origins",
-    "designing-efficient-quantum-circuits",
     "an-update-on-independent-evaluators",
     "2026-us-midterms",
     "singapore-office-opening",
@@ -60,8 +60,8 @@
     "expanding-project-glasswing",
     "confidential-draft-s1-sec",
     "series-h",
-    "glasswing-initial-update",
     "exploit-evals",
+    "glasswing-initial-update",
     "gates-foundation-partnership",
     "claude-for-small-business",
     "enterprise-ai-services-company",
@@ -112,6 +112,6 @@
     "training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
     "a-general-language-assistant-as-a-laboratory-for-alignment"
   ],
-  "updated_at": "2026-12-14T05:07:08.005Z",
+  "updated_at": "2026-12-15T05:06:30.118Z",
   "count": 111
 }

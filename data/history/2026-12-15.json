@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-15T05:06:20.792Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "published_at": "2026-12-14T18:00:00.000Z",
+          "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "published_at": "2026-12-14T12:00:00.000Z",
+          "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "published_at": "2026-12-14T00:00:00.000Z",
+          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "published_at": "2026-12-14T00:00:00.000Z",
+          "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-15T05:06:30.119Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Anthropic Changelog 2026-12-14",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-14T00:00:00Z",
+          "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure . SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins,",
+          "source": "Anthropic Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-15T05:06:35.385Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-15**\n\n## API 变更\n\n### Anthropic\n\n**Plugins API 结束 Beta**\nPlugins API 已正式退出 Beta，无需再发送 `ce-plugins-2026-09-01` Beta 请求头；不带该请求头时，必须提供有效的 `anthropic-version`。此外，`content_scan.reason` 的值格式会因请求头而异：不带 Beta 头时使用下划线（如 `credential_exposure`），带头时使用连字符，升级前应检查依赖这些值的判断逻辑。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 博客与行业动态\n\n### OpenAI\n\n**Meet Skydive**\nSkydive 可让 ChatGPT 实时查看并操作 Mac，用户可通过文字或语音指令引导其执行任务。这展示了 AI 助手向桌面操作场景扩展的方向；开发者可关注此类交互能力对自动化工作流的影响。  \n🔗 https://openai.com/index/meet-skydive\n\n**Preserving human understanding in the age of superintelligence**\nOpenAI 介绍了在超级智能时代保持 AI 研究受人类指导的思路，并表示不会追求完全递归式自我改进。文章聚焦研究治理与人类监督，不涉及模型或 API 参数变更。  \n🔗 https://openai.com/index/preserving-human-understanding\n\n**At CodeRabbit, a designer turns ideas into software with Codex**\nCodeRabbit 设计师 Isabella Wang 使用 Codex 将设计构想推进到可投入生产的软件，并完成客户可见的动画等功能。案例展示了 Codex 在设计到实现流程中的应用，但未披露新的 API 或模型能力参数。  \n🔗 https://openai.com/business/customer-stories/coderabbit-design-production-codex\n\n**Ollive AI keeps agents in check with the Decisions API and Codex**\nOllive AI 使用 Decisions API 识别 AI 代理可能违反规则的行为，并借助 Codex 测试修复方案，以构建 AI 责任保障服务。该案例体现了规则判断与代码测试结合的应用方式，原文摘要未提供接口参数或性能指标。  \n🔗 https://openai.com/business/customer-stories/ollive-ai-decisions-api\n\n## 模型状态\n\n本次检测未发现 OpenAI、Anthropic 或 Google Gemini 的新模型、下线模型或模型参数变更。Google Gemini 本次也未检测到其他更新。"
+}
