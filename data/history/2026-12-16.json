@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-16",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-16T05:02:42.134Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "published_at": "2026-12-15T18:00:00.000Z",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "published_at": "2026-12-15T08:00:00.000Z",
+          "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-16T05:02:52.015Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Anthropic Changelog 2026-12-16",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.\n\n API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compa",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-15 [v1/chat/completions]",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .\n\n API tracing is now available on Claude Models on Google Cloud (Anthropic managed) . With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin AP",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[security] Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        },
+        {
+          "title": "[policy] Policy principles for embedding independent evaluators in frontier AI companies",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-16T05:02:58.081Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "published_at": "2026-12-15T17:30:00.000Z",
+          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-15 [gemini-decision-2]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "- Gemini Decision 2 (gemini-decision-2): Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta). Gemini Decision 2 evaluates text, images, video, audio, and PDFs with zero output tokens, returning yes/no (noul) probabilities across [0, 1] and score confidence that reflects how tightly predictions cluster around score. See Model calibration and migration, Pricing, and Rate limits.\n- Lyria 4 (lyria-4) generally available (GA): Released Lyria 4 (lyria-4) on the paid ti",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "third_party",
+      "detected_at": "2026-12-16T05:03:00.355Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Artificial Analysis] Microsoft Azure performance results now available Claude Fable 5.2 (Max, Default",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "Microsoft Azure performance results now available Claude Fable 5.2 (Max, Default Fallback) Claude Fable 5.2 (Max, Default Fallback)",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] Anthropic performance results now available Claude Fable 5.2 (Max, Default Fallb",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "Anthropic performance results now available Claude Fable 5.2 (Max, Default Fallback)",
+          "source": "Artificial Analysis"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**日期：2026 年 12 月 16 日**\n\n今日未检测到 OpenAI、Anthropic 或 Google Gemini 的模型新增、下架或参数变更。重点更新包括 Gemini Decision 2 发布、Lyria 4 转为 GA，以及 Anthropic API 追踪和受限沙箱行为调整。\n\n## Google Gemini\n\n### 模型发布与 API 更新\n\n**Gemini Decision 2 发布；Lyria 4 转为 GA**  \nGemini Decision 2 已与 Gemini Decision 1 一同上线 Decisions API（v1beta），可评估文本、图像、视频、音频和 PDF，输出 yes/no 概率及置信度，且不产生输出 token。更新还宣布 Lyria 4（`lyria-4`）在付费层级正式可用；本次摘要未提供其价格、速率限制或与前代模型的详细对比。  \n🔗 https://aistudio.google.com/docs/changelog\n\n### 博客与研究\n\n**Gemini 4 加速科研探索**  \nGoogle 介绍 Gemini 4 与 Google Antigravity 在量子物理、蛋白质生物学和科学模拟中的应用，重点是协助研究人员加快探索与发现。文章摘要未提供具体性能数字或 API 调用方式，适配前仍需查阅原文确认可用能力。  \n🔗 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/\n\n## Anthropic\n\n### API 与追踪变更\n\n**API tracing 覆盖 Advisor 调用及 Managed Agents 会话压缩**  \n追踪现在会记录 Advisor 工具对模型的调用，每次调用新增 `anthropic.model_request` span，并包含 Advisor 所用模型及 token 用量。Managed Agents 的 compaction 追踪也调整为将模型与 token 用量放在模型请求 span 中；若查询原先从 compaction span 读取这些字段，需更新埋点查询。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n**受限网络的 Managed Agents 沙箱 API 请求限制收紧**  \nClaude API 开始拒绝更多来自网络受限的 Managed Agents 云沙箱的请求，包括使用其他组织 API key 或 token 的调用；错误会分阶段传递到沙箱。开发者需检查相关调用并按文档迁移，避免依赖跨组织凭据或原有网络访问方式。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n**Claude Models on Google Cloud 开放 API tracing**  \nAnthropic 管理的 Google Cloud Claude Models 现支持 API tracing，可在 Claude Console 或通过 Admin API 配置 OpenTelemetry destination，操作需要 `roles/claude.admin`。使用 Google Cloud 部署的团队可据此接入追踪；实施前应核对完整变更说明中的配置步骤。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n### 行业与安全\n\n**Anthropic 称已阻止利用 Claude 的欺骗性招募行动**  \nAnthropic 发布安全公告，主题是制止一场与俄罗斯对乌战争相关、利用 Claude 的欺骗性招募行动。检测数据未提供行动经过、规模或处置细节，开发者可关注原文了解事件背景及可能涉及的安全防护经验。  \n🔗 https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia\n\n**关于在前沿 AI 公司嵌入独立评估者的政策原则**  \nAnthropic 发布关于在前沿 AI 公司内部嵌入独立评估者的政策原则，聚焦评估机制与独立性安排。检测摘要未列出具体原则条目或执行要求，相关团队应阅读原文判断其对模型治理与评估流程的参考价值。  \n🔗 https://www.anthropic.com/news/policy-principles-embedded-evaluators\n\n## OpenAI\n\n### 博客与技术动态\n\n**Dynamic Weird Machine Programming：评估 NGINX HTTP/2 漏洞**  \nOpenAI 使用 GPT-6 Cyber 与 dynamic weird machine programming 评估一项 NGINX HTTP/2 漏洞，并指出部分缺陷可能比此前认为的更容易稳定利用。对安全开发者而言，这提示漏洞风险评估不能只依赖传统利用难度判断；本条为研究动态，并非 API 参数变更。  \n🔗 https://openai.com/index/dynamic-weird-machine-programming\n\n**Meesho 使用 Codex 自动处理低风险代码审查**  \nMeesho 基于 GPT-6.1 Sol 与 Codex SDK 构建代码审查系统，自动检查有明确证据的 bug，并将风险较高的改动交由人工复核。该案例体现了将自动化审查限定在低风险范围、保留人工升级路径的落地模式；数据未提供准确率或成本指标。  \n🔗 https://openai.com/business/customer-stories/meesho-code-review-codex\n\n## 第三方评测动态\n\n**Artificial Analysis 新增 Azure 上 Claude Fable 5.2 性能结果**  \nArtificial Analysis 更新了 Microsoft Azure 上 Claude Fable 5.2 的评测结果，涉及 Max 与 Default Fallback 配置。摘要未提供具体指标或与其他托管渠道的数值对比，选型时应查看评测页面的完整数据。  \n🔗 https://artificialanalysis.ai/changelog\n\n**Artificial Analysis 新增 Anthropic 上 Claude Fable 5.2 性能结果**  \nArtificial Analysis 同时发布 Anthropic 渠道下 Claude Fable 5.2（Max、Default Fallback）的性能结果。该更新便于与 Azure 评测作渠道对照，但当前数据未列出延迟、吞吐或质量分数，不能据此直接判断优劣。  \n🔗 https://artificialanalysis.ai/changelog"
+}
