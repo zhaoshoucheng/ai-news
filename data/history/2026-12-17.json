@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-17",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-17T05:05:43.183Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-15 [v1/organization/webhook_endpoints, v1/organization/webhook_event_types]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "Feature \n\nv1/organization/webhook_endpoints\n\nv1/organization/webhook_event_types\n\nUse an Admin API key to list the webhook event types available to your organization , create an endpoint , and send a test event . Check status_code to see how your server responded. The test can return success: true even if your server returned HTTP 500.",
+          "source": "OpenAI Changelog"
+        },
+        {
+          "title": "[Update] OpenAI Changelog 2026-12-15 [v1/fine_tuning, v1/models]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "Update \n\nv1/fine_tuning\n\nThe self-serve fine-tuning API shut down. You can no longer create jobs or retrieve job history. Use GET /v1/models to find fine-tuned models your project can access. You can still use each one for inference until its base model shuts down.",
+          "source": "OpenAI Changelog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-14 [v1/agents/sessions]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-14T00:00:00Z",
+          "summary": "Feature \n\nv1/agents/sessions/{session_id}/events\n\nIn the Agents API public beta, you can set an outcome to have a separate evaluator check the agent’s work. Send agent.session.input.set_outcome with your criteria in outcome.input . With outcome.max_iterations set to 2 , the agent gets one revision and a second check if the first verdict is needs_revision .",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-17T05:05:51.072Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-16",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta .\n\nIn the Compliance API Activity Feed , platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com . Activities recorded before this change keep the whole URL.\n\nWe’ve launched support for",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[announcements] Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-17T05:05:57.029Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "published_at": "2026-12-16T16:00:00.000Z",
+          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-16 [gemini-live-1, gemini-4-live, gemini-live-duplex-1]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "- Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket). Delivers stronger multi-step tool completion, smoother spoken narration during background reasoning, consistent voice stability across long multi-turn sessions, 70+ languages, and over 2,000 preset voices. See Choosing a L",
+          "source": "Google Gemini Changelog"
+        },
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-15 [gemini-4-argon, gemini-4-carbon, gemini-4-neon, gemini-decision-2]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": "- Gemini 4 Argon deprecation: gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini 4 Carbon rates. New projects cannot call gemini-4-argon. Update your model string to gemini-4-carbon, or use gemini-4-neon for faster responses. Review the Gemini 4 Carbon migration guide.\n- Gemini Decision 2 (gemini-decision-2): Released Gemini Decis",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-17**\n\n今日未检测到模型清单层面的新增、下线或参数变更。重点变更集中在 Google Gemini 实时模型 GA 与模型迁移、OpenAI API 调整，以及 Anthropic 遥测接口更新。\n\n## 模型与模型生命周期\n\n### Google Gemini\n\n**Gemini Live 1 正式发布（GA）**\nGemini Live 1（`gemini-live-1`）已面向免费和付费用户正式开放，支持实时音视频对话。可通过 Live Interactions API（WebRTC、WebSocket）和 BidiGenerateContent（WebSocket）调用；更新还提及多步工具执行、长会话语音稳定性、70 多种语言及 2,000 多种预设语音，对实时语音应用开发者尤其相关。  \n🔗 https://aistudio.google.com/docs/changelog\n\n**Gemini 4 Argon 弃用并迁移至 Carbon**\n`gemini-4-argon` 自 2026 年 12 月 15 日起弃用，Google AI Studio 不再提供该模型供选择；现有项目的请求会自动路由至 `gemini-4-carbon`，并按 Carbon 费率计费，新项目则无法调用 Argon。开发者应更新模型标识；若更看重响应速度，可评估 `gemini-4-neon`。  \n🔗 https://aistudio.google.com/docs/changelog\n\n**Gemini Decision 2 发布**\nGoogle 的 12 月 15 日更新列出 Gemini Decision 2（`gemini-decision-2`）发布；本次检测到的摘要未提供其能力、价格或上下文长度等细节。接入前建议查看官方变更记录，确认模型用途及调用方式。  \n🔗 https://aistudio.google.com/docs/changelog\n\n## API 与平台变更\n\n### OpenAI\n\n**新增组织 Webhook 管理与测试接口**\nOpenAI 新增 `v1/organization/webhook_endpoints` 和 `v1/organization/webhook_event_types`，管理员可使用 Admin API key 查询组织支持的事件类型、创建端点并发送测试事件。注意，测试响应中的 `success: true` 不代表服务端返回成功；应检查 `status_code`，例如服务器返回 HTTP 500 时仍可能显示测试成功。  \n🔗 https://developers.openai.com/api/docs/changelog\n\n**自助微调 API 停止服务**\n`v1/fine_tuning` 自助微调 API 已关闭，开发者不能再创建微调任务或查询历史任务。可通过 `GET /v1/models` 查看项目可访问的微调模型；已有模型在其基础模型停止服务前仍可用于推理。  \n🔗 https://developers.openai.com/api/docs/changelog\n\n**Agents API 增加结果评估与修订流程**\nAgents API 公测版新增 `v1/agents/sessions/{session_id}/events` 的结果评估能力，可通过 `agent.session.input.set_outcome` 提交评估标准。将 `outcome.max_iterations` 设为 2 时，智能体在首次评估结果为 `needs_revision` 后可进行一次修订并再次接受检查。  \n🔗 https://developers.openai.com/api/docs/changelog\n\n### Anthropic\n\n**OpenTelemetry 遥测接口结束 Beta**\nOpenTelemetry 导出已转为正式支持，遥测目的地 API 不再要求 `telemetry-destinations-2026-08-11` Beta 请求头，使用该接口的集成可移除旧 Header。合规活动 Feed 对新记录的目的地 URL 仅保存协议、主机和端口；变更前的记录仍保留完整 URL。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业与产品动态\n\n### OpenAI\n\n**Deutsche Telekom 将实时翻译接入电话通话**\nDeutsche Telekom 使用 OpenAI 模型与 Codex 开发通话实时 AI 翻译，目标是降低语言障碍并加快创新。该案例展示了生成式 AI 在通信服务中的落地方式，对开发者而言，实时语音处理与翻译是值得关注的应用场景。  \n🔗 https://openai.com/business/customer-stories/deutsche-telekom-iaw\n\n### Anthropic\n\n**Anthropic 与 Arm 推进模型硬件标准**\nAnthropic 发布了与 Arm 合作推进模型硬件标准的消息，主题聚焦模型与硬件标准的协同。检测到的摘要未提供标准内容、技术要求或实施计划，相关开发者可关注原文后续披露的具体规范。  \n🔗 https://www.anthropic.com/news/model-hardware-standard-arm\n\n### Google Gemini\n\n**Gemini Titanium 聚焦前沿网络防御**\nGoogle 将 Gemini Titanium 定位为面向网络防御的前沿模型，并称其具备先进的网络防御表现。检测摘要未披露基准成绩、可用范围或 API 接入方式，暂不宜据此判断其是否已开放给开发者调用。  \n🔗 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+}

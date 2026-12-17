@@ -1,5 +1,6 @@
 {
   "slugs": [
+    "model-hardware-standard-arm",
     "disrupting-deceptive-recruitment-russia",
     "policy-principles-embedded-evaluators",
     "risk-report-updates",
@@ -37,7 +38,6 @@
     "anthropic-cyber-mission",
     "2026-usage-policy-update",
     "genesis-mission-commitment",
-    "claude-haiku-5-5",
     "project-swap",
     "claude-discovers-novel-enzyme-system",
     "accenture-embedded-evaluation",
@@ -47,7 +47,6 @@
     "investigating-incidents-cybersecurity-evals",
     "economic-futures-research-fund-agenda",
     "rare-disease-research-grants",
-    "claude-for-teachers",
     "ben-bernanke",
     "redeploying-fable-5",
     "claude-science-ai-workbench",
@@ -72,9 +71,7 @@
     "bengaluru-office-partnerships-across-india",
     "chris-liddell-appointed-anthropic-board",
     "building-c-compiler",
-    "anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute",
     "gov-UK-partnership",
-    "claude-on-mars",
     "mariano-florentino-long-term-benefit-trust",
     "donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
     "anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
@@ -108,6 +105,6 @@
     "training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
     "a-general-language-assistant-as-a-laboratory-for-alignment"
   ],
-  "updated_at": "2026-12-16T05:02:52.015Z",
-  "count": 107
+  "updated_at": "2026-12-17T05:05:51.072Z",
+  "count": 104
 }
