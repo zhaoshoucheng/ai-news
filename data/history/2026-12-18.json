@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-18",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-18T05:05:20.105Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "published_at": "2026-12-17T17:00:00.000Z",
+          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "published_at": "2026-12-17T00:00:00.000Z",
+          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-18T05:05:32.830Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Anthropic Changelog 2026-12-17",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-17T00:00:00Z",
+          "summary": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it’s ava",
+          "source": "Anthropic Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-18T05:05:39.239Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    },
+    {
+      "provider": "third_party",
+      "detected_at": "2026-12-18T05:05:41.386Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Artificial Analysis] Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index Pairing Gemini 4 Carbon wit",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-17T00:00:00Z",
+          "summary": "🔔 New article published Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index Pairing Gemini 4 Carbon with a Claude Opus 5.5 critic scores 60, 5 points above Gemini 4 Carbon alone in Antigravity CLI",
+          "source": "Artificial Analysis"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-18**\n\n## 模型与 API 变更\n- **OpenAI、Anthropic、Google Gemini：未检测到模型或 API 变更。** 本次数据中三家均无新模型、下架模型或模型参数变更；Google Gemini 也没有博客或公告更新。\n\n## 厂商动态与博客\n\n### OpenAI\n**Global post-election report**  \nOpenAI 回顾了 ChatGPT 在 2026 年选举期间帮助选民获取可靠信息的情况，并介绍应对 AI 滥用、保护选举系统的相关工作。对开发者而言，这篇报告聚焦 AI 产品在选举信息场景中的使用与风险治理，不涉及 API 变更。  \n🔗 https://openai.com/index/global-post-election-report\n\n**PerfectTed is making AI everyone’s advantage**  \nPerfectTed 介绍了如何结合 ChatGPT、Codex 与 OpenAI API，支持创意工作、自动化流程，并帮助团队扩展全球抹茶品牌业务。文章展示了企业将生成式 AI 融入日常运营的应用案例，但未披露新的模型或 API 能力。  \n🔗 https://openai.com/business/customer-stories/perfectted\n\n### Anthropic\n**Anthropic Changelog 2026-12-17**  \nAnthropic 开始允许获批企业向符合条件的客户提供 Enterprise Frontier Safeguards（EFS），目前该能力处于 beta 阶段。计划集成或转售相关服务的企业应确认自身资质及目标客户是否符合条件；本条未提供模型参数变化。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业动态\n\n### 第三方评测\n**Artificial Analysis：编程代理评测更新**  \nArtificial Analysis 报告称，Perplexity CLI 与 GitHub Copilot Fusion 在 Coding Agent Index 中并列领先；另据摘要，将 Gemini 4 Carbon 与 Claude Opus 5.5 作为评审模型组合后，Antigravity CLI 得分为 60，比单独使用 Gemini 4 Carbon 高 5 分。该结果可供开发者参考，但属于第三方评测，不代表厂商官方基准。  \n🔗 https://artificialanalysis.ai/changelog"
+}
