@@ -1,5 +1,6 @@
 {
   "slugs": [
+    "expanding-safeguards-ai-research",
     "model-hardware-standard-arm",
     "disrupting-deceptive-recruitment-russia",
     "policy-principles-embedded-evaluators",
@@ -36,12 +37,12 @@
     "distillation-defenses",
     "investigating-unintended-model-actions",
     "anthropic-cyber-mission",
-    "2026-usage-policy-update",
     "project-swap",
     "claude-discovers-novel-enzyme-system",
     "accenture-embedded-evaluation",
     "claude-uplifts-biomolecular-modeling",
     "claude-mythos-and-fable-5-1",
+    "intelligence-targeting-conventional-weapons-capabilities",
     "improving-alignment-security-efforts",
     "model-hardware-standard-research-preview",
     "investigating-incidents-cybersecurity-evals",
@@ -64,6 +65,7 @@
     "election-safeguards-update",
     "introducing-anthropic-science",
     "claude-partner-network",
+    "responsible-scaling-policy-v3",
     "detecting-and-preventing-distillation-attacks",
     "anthropic-rwanda-mou",
     "bengaluru-office-partnerships-across-india",
@@ -82,6 +84,7 @@
     "introducing-the-anthropic-economic-futures-program",
     "confidential-inference-trusted-vms",
     "reed-hastings",
+    "activating-asl3-protections",
     "ai-for-science-program",
     "introducing-the-anthropic-economic-advisory-council",
     "detecting-and-countering-malicious-uses-of-claude-march-2025",
@@ -89,6 +92,7 @@
     "anthropic-s-response-to-governor-newsom-s-ai-working-group-draft-report",
     "introducing-anthropic-transparency-hub",
     "mou-uk-government",
+    "announcing-our-updated-responsible-scaling-policy",
     "us-elections-readiness",
     "anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
     "specific-versus-general-principles-for-constitutional-ai",
@@ -98,6 +102,6 @@
     "training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
     "a-general-language-assistant-as-a-laboratory-for-alignment"
   ],
-  "updated_at": "2026-12-18T05:05:32.829Z",
-  "count": 97
+  "updated_at": "2026-12-21T05:03:20.995Z",
+  "count": 101
 }

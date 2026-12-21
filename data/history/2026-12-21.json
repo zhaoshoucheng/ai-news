@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-21",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-21T05:03:09.929Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "published_at": "2026-12-18T08:00:00.000Z",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "published_at": "2026-12-18T08:00:00.000Z",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-18 [gpt-live-1.2, GPT-Live-1.2, v1/live/sessions]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Feature \n\ngpt-live-1.2\n\nv1/live/sessions\n\n GPT-Live-1.2 accepts live video input during a voice conversation. Set session.model to gpt-live-1.2 and include video in your WebRTC offer so callers can share their camera without restarting the call.\n\nTo use one of ten new built-in voices , set session.audio.output.voice when you create the session.\n\n \n\n tanyang and bailin for Mandarin Chinese\n\n senda and lino for Spanish (Spain)\n\n yaz and orkun for Turkish\n\n sandeul for Korean\n\n aabha for Indian Eng",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-21T05:03:20.996Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-18",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools .\n\nThe TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will re",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[safeguards] Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-21T05:03:28.577Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "published_at": "2026-12-18T16:00:00.000Z",
+          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+          "source": "Google Gemini Blog"
+        },
+        {
+          "title": "[Feature] Google Gemini Changelog 2026-12-18 [gemini-helium, gemini-4-hydrogen]",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "- Gemini Helium (gemini-helium) generally available (GA): Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen, Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, computer use, coding, and complex everyday tasks. It provides a unified 1M-token context window (with a 64K-token per-request defa",
+          "source": "Google Gemini Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "third_party",
+      "detected_at": "2026-12-21T05:03:30.896Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Artificial Analysis] TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks GPT-6.3 Astra (max) leads TinkerB",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "🔔 New article published TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks GPT-6.3 Astra (max) leads TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 (max) at 27.2",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] Google&#x27;s new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "🔔 New article published Google&#x27;s new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task Gemini Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Gemini 4 Hydrogen (xhigh, 50) and level with Claude Opus 5.5 (max, 55), at ~32% of Opus&#x27;s Cost per Task Artificial Analysis Intelligence Index methodolo",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Gemini Helium (Xhigh) Intelligence Index: 55",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "New language model evaluation results available Gemini Helium (Xhigh) Intelligence Index: 55",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Gemini Helium (High) Intelligence Index: 50",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "New language model evaluation results available Gemini Helium (High) Intelligence Index: 50",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Gemini Helium (Minimal) Intelligence Index: 21",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "New language model evaluation results available Gemini Helium (Minimal) Intelligence Index: 21",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Gemini Helium (Low) Intelligence Index: 25",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "New language model evaluation results available Gemini Helium (Low) Intelligence Index: 25",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Gemini Helium (Medium) Intelligence Index: 40",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "New language model evaluation results available Gemini Helium (Medium) Intelligence Index: 40",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] Google performance results now available Gemini Helium (High) Gemini Helium (Min",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Google performance results now available Gemini Helium (High) Gemini Helium (Minimal) Gemini Helium (Xhigh) Gemini Helium (Low) Gemini Helium (M",
+          "source": "Artificial Analysis"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-21**  \n今日数据未报告结构化模型增删或参数变更；重点来自 Gemini Helium GA、OpenAI GPT-Live-1.2 实时视频能力及 Anthropic MCP 图片支持。\n\n## 新模型与模型评测\n\n### Google Gemini\n\n**Gemini Helium 正式发布，覆盖 AI Studio 与 Gemini API**\nGemini Helium 已在 Google AI Studio 和 Gemini API 的免费与付费层正式上线，并提供给 Interactions API 与 `generateContent` 使用。它接替 Gemini 4 Hydrogen，面向高并发任务，强调并行子代理、计算机操作与编码能力；提供统一 1M-token 上下文窗口，单次请求默认上限为 64K tokens。  \n🔗 https://aistudio.google.com/docs/changelog\n\n**Artificial Analysis：Gemini Helium 的智能指数与任务成本对比**\nArtificial Analysis 称，Gemini Helium（xhigh）在 Intelligence Index v5.1 得分为 55，与 Claude Opus 5.5（max）持平，并比 Gemini 4 Hydrogen（xhigh）的 50 分高 5 分。其单任务成本约为 Opus 5.5 的 32%，可供开发者评估性能与成本的取舍；该结果来自第三方评测。  \n🔗 https://artificialanalysis.ai/changelog\n\n**Artificial Analysis：Gemini Helium 各推理档位评测**\n第三方评测公布了 Gemini Helium 不同推理档位的 Intelligence Index：xhigh 为 55、high 为 50、medium 为 40、low 为 25、minimal 为 21。档位差异较大，开发者可结合任务复杂度与预算选择推理强度；数据未提供各档位的延迟或价格详情。  \n🔗 https://artificialanalysis.ai/changelog\n\n**Artificial Analysis：Gemini Helium 性能结果上线**\nArtificial Analysis 已上线 Gemini Helium 各档位的性能结果，涵盖 high、minimal、xhigh、low 等配置。摘要未列出具体性能数值，开发者应查看原始结果后再用于延迟或吞吐量评估。  \n🔗 https://artificialanalysis.ai/changelog\n\n### OpenAI\n\n**GPT-Live-1.2 支持全双工实时视频**\nOpenAI 表示，GPT-Live-1.2 可在语音对话中接收实时视频，同时观看用户分享的画面并进行语音交互。该能力扩展至 ChatGPT 和 OpenAI API，适用于需要同步视觉输入与实时响应的应用场景。  \n🔗 https://openai.com/index/introducing-gpt-live-1-2\n\n## API 与功能变更\n\n### OpenAI\n\n**OpenAI API：Live Sessions 新增视频输入与语音选项**\nLive Sessions 支持将 `session.model` 设为 `gpt-live-1.2`，并在 WebRTC offer 中加入视频，使调用方可在不中断通话的情况下分享摄像头画面。创建会话时还可通过 `session.audio.output.voice` 选择新增语音；摘要列出的新增声音包括普通话 `tanyang`、`bailin`，以及西班牙语（西班牙）`senda`、`lino`、土耳其语 `yaz`、`orkun`、韩语 `sandeul` 和印度英语 `aabha`。  \n🔗 https://developers.openai.com/api/docs/changelog\n\n### Anthropic\n\n**MCP Connector Beta 支持接收 MCP 工具返回的图片**\nAnthropic 为 MCP connector 增加工具图片支持，需使用 beta header `mcp-client-2026-11-21`。Claude 可接收工具返回的图片，相关内容会出现在响应的 `mcp_tool_result` block 中；集成方需确认解析逻辑能处理该类结果。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n**Claude API 及相关站点将更换为 P-384 TLS 证书**\nClaude API、Claude Console 与 claude.ai 的 TLS 证书将改用 P-384 密钥；多数客户端无需调整。若客户端或代理使用不支持 P-384 的 TLS 1.2，应启用 TLS 1.3（官方推荐）或配置 P-384；摘要未包含证书更换时间表。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业评测与基准\n\n**Artificial Analysis：GPT-6.3 Astra 在 TinkerBench-AA 领先**\nTinkerBench-AA 评估 AI agent 为真实任务微调现成模型的表现；GPT-6.3 Astra（max）以 30.5 的 Pareto Lift Score 排名第一，Claude Fable 5.2（max）以 27.2 紧随其后。该结果反映特定基准下的微调效果，不宜直接等同于通用模型能力排名。  \n🔗 https://artificialanalysis.ai/changelog\n\n## 博客与产品动态\n\n### OpenAI\n\n**OpenAI 介绍 ChatGPT Intelligent UI 的构建方式**\nOpenAI 介绍了 ChatGPT Intelligent UI 的技术架构，核心包括新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。对开发者而言，这展示了模型输出与原生界面组件结合的实现思路，但摘要未提供可直接调用的 API 细节。  \n🔗 https://openai.com/index/how-we-built-intelligent-ui\n\n**Abundance Wealth Counselors 将 ChatGPT、Codex 与 dots 用于业务流程**\n这家财富咨询机构利用 AI 自动处理文书、构建定制工具，并提前发现潜在问题。案例显示生成式 AI 与代码辅助工具可用于金融服务运营流程；摘要未披露部署架构或量化节省数据。  \n🔗 https://openai.com/business/customer-stories/abundance-wealth-counselors\n\n**Qodo 分享代码审查中的模型效果与用量变化**\n案例称，GPT-5.6 相较 GPT-5.5 将代码审查速度提升 1.5 倍、token 用量减少 50%；GPT-6 则使用户实际采纳的 bug 发现比例提高 20%。这些数字来自 Qodo 的业务案例，可作为模型选型参考，不代表独立基准测试。  \n🔗 https://openai.com/business/customer-stories/qodo\n\n**ChatGPT for Marketing 推出 Marketing 插件**\nOpenAI 介绍了 Marketing 插件，可将客户研究转化为营销简报、品牌邮件、广告和视频。对营销工具开发者而言，这体现了从研究到内容生成的一体化工作流；摘要未给出插件的 API 接口或可用范围。  \n🔗 https://openai.com/index/market-beyond-your-means\n\n**OpenAI 与 Etched 探索更快推理**\nOpenAI 称，其模型在 Etched 芯片上加速了推理，并在 28 小时内构建、优化了 Kimi-K3 kernel，达到估算性能上限的 97%。该案例展示模型辅助硬件 kernel 优化的潜力，但摘要未提供具体吞吐量、延迟或对外可用性信息。  \n🔗 https://openai.com/index/faster-inference-with-etched\n\n### Anthropic\n\n**Anthropic 扩大 AI 研究领域的安全防护**\nAnthropic 发布了扩展 AI 研究安全防护的公告，但所给数据未附正文摘要。仅凭当前信息无法判断具体新增措施或对 API 使用的影响，建议开发者查看原文了解政策细节。  \n🔗 https://www.anthropic.com/news/expanding-safeguards-ai-research\n\n### Google Gemini\n\n**Google 回顾 2026 年面向 Agentic AI 的研究进展**\nGoogle 的年度回顾聚焦 2026 年研究进展，称这些进步改变了人们工作、创作和解决问题的方式。摘要没有列出具体模型、API 或技术指标，因此对开发者的直接适配影响暂不明确。  \n🔗 https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+}
