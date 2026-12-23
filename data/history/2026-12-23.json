@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-23T05:05:44.341Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published_at": "2026-12-22T19:00:00.000Z",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published_at": "2026-12-22T12:00:00.000Z",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-23T05:05:59.722Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-22 [claude-tag-2026-10-21]",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-22T00:00:00Z",
+          "summary": "Claude Enterprise cost and usage reports can now have null in model , product , and context_window . This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API . Update your integration to accept these values. See Working with the API .\n\nThese reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Req",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[Science] Will Claude discover dark matter? No, but it can help (a lot)",
+          "url": "https://www.anthropic.com/news/will-claude-discover-dark-matter",
+          "published_at": "2026-12-22T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-23T05:06:06.702Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-23**\n\n## 模型发布与参数变更\n本次未检测到 OpenAI、Anthropic 或 Google Gemini 的新模型、下架模型或现有模型参数变更。\n\n## API 与产品更新\n\n### Anthropic\n\n**Claude 企业分析报告字段与费用展示调整**  \n自 2026 年 11 月 1 日（UTC）起，Usage and Cost Analytics API 与 Claude Enterprise Analytics API 的报告中，`model`、`product` 和 `context_window` 字段可能为 `null`，集成需支持空值。报告也会在计费周期结束前显示部分费用，因此 2026 年 11 月和 12 月的总额可能高于已保存的旧报告；这不代表产生了新收费。  \n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业与产品动态\n\n### OpenAI\n\n**ChatGPT for Financial Services 引入 GPT-6.3 Astra**  \nOpenAI 更新了面向金融服务的 ChatGPT，采用 GPT-6.3 Astra，并强调增强金融推理与金融信息检索能力。更新还包括公司筛选工具和更丰富的金融数据；开发者可据此关注金融场景产品能力变化，但本次数据未显示模型 API 参数或接口变更。  \n🔗 https://openai.com/index/chatgpt-financial-services-updates\n\n**OpenAI 更新安全案例评估方法**  \nOpenAI 介绍了如何通过安全案例决定训练任务何时启动或暂停，评估维度包括模型对齐、风险遏制和监控。对开发者而言，这属于训练与安全治理流程更新，本次摘要未提供可直接适配的 API 或模型参数变化。  \n🔗 https://openai.com/index/openai-safety-cases-update\n\n### Anthropic\n\n**Claude 与暗物质研究**  \nAnthropic 发布了一篇探讨 Claude 能否助力暗物质研究的文章；检测数据未提供正文摘要，因此无法确认具体研究方法、结果或 Claude 的实际贡献。现有信息仅能表明文章关注 AI 在科学研究中的辅助作用，没有可确认的 API 或产品变更。  \n🔗 https://www.anthropic.com/news/will-claude-discover-dark-matter\n\n## Google Gemini\n本次未检测到模型、参数、API 或内容更新。"
+}

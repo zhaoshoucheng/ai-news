@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-22",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-22T05:03:16.865Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "published_at": "2026-12-21T14:00:00.000Z",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "published_at": "2026-12-21T06:00:00.000Z",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "published_at": "2026-12-21T05:44:00.000Z",
+          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "published_at": "2026-12-21T00:00:00.000Z",
+          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "published_at": "2026-12-21T00:00:00.000Z",
+          "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+          "source": "OpenAI Blog"
+        },
+        {
+          "title": "[Feature] OpenAI Changelog 2026-12-21 [gpt-6.2-cyber, GPT-6.2, GPT-6, v1/responses]",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "Feature \n\ngpt-6.2-cyber\n\nv1/responses\n\nOrganizations approved for GPT-6.2 Cyber can use the Responses API to investigate vulnerabilities in code and binaries and verify patches. If you already use GPT-6 Cyber, check access to the new model before switching.",
+          "source": "OpenAI Changelog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-22T05:03:24.925Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Feature] Anthropic Changelog 2026-12-21 [claude-opus-5-6, claude-sonnet-5-6]",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "We’ve launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What’s new in Claude Opus 5.6 and Prompting Claude Opus 5.6 .\n\nCl",
+          "source": "Anthropic Changelog"
+        },
+        {
+          "title": "[policy] Piloting a speed limit on AI self-improvement",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        },
+        {
+          "title": "[policy] Updating Claude’s constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        },
+        {
+          "title": "[announcements] Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        },
+        {
+          "title": "[Alignment] Sharing our current approach to aligning Claude",
+          "url": "https://www.anthropic.com/news/aligning-claude",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "",
+          "source": "Anthropic News"
+        }
+      ]
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-22T05:03:29.740Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published_at": "2026-12-21T16:00:00.000Z",
+          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+          "source": "Google Gemini Blog"
+        }
+      ]
+    },
+    {
+      "provider": "third_party",
+      "detected_at": "2026-12-22T05:03:31.885Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Artificial Analysis] Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of F",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "🔔 New article published Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2 Opus 5.6 (max) scores 65, up 10 points from Opus 5.5, and Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at ~10% of its Cost per Task and Sonnet 5.6 (max) scores 59, up 7 points from Sonnet 5.5",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "🔔 New article published Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work Kimi K3.2 Flash scores level with Kimi K3.1 Pro (43) and MiniMax-M4 (max, 43), 5 points ahead of DeepSeek V4.1 Flash 1214 (max, 38)",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: GPT-6.3",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available GPT-6.3 Astra (Max, Default System Prompt)",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Opus 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Opus 5.6 (Max, Default Fallback) Intelligence Index: 65",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Opus 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Opus 5.6 (Xhigh, Default Fallback) Intelligence Index: 62",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Opus 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Opus 5.6 (High, Default Fallback) Intelligence Index: 61",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Sonnet 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Sonnet 5.6 (Xhigh, Default Fallback) Intelligence Index: 57",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Sonnet 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Sonnet 5.6 (Low, Default Fallback) Intelligence Index: 46",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Sonnet 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Sonnet 5.6 (High, Default Fallback) Intelligence Index: 54",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Opus 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Opus 5.6 (Medium, Default Fallback) Intelligence Index: 59",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Sonnet 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Sonnet 5.6 (Max, Default Fallback) Intelligence Index: 59",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Sonnet 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Sonnet 5.6 (Medium, Default Fallback) Intelligence Index: 49",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] New evaluation: Claude Opus 5.6",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "New language model evaluation results available Claude Opus 5.6 (Low, Default Fallback) Intelligence Index: 59",
+          "source": "Artificial Analysis"
+        },
+        {
+          "title": "[Artificial Analysis] Anthropic performance results now available Claude Sonnet 5.6 (High, Default Fal",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-21T00:00:00Z",
+          "summary": "Anthropic performance results now available Claude Sonnet 5.6 (High, Default Fallback) Claude Sonnet 5.6 (Max, Default Fallback) Claude Opus 5.6 (Xhigh, Default Fallback) Claude Opus 5.6 (High, Default Fallback) Claude Sonnet 5.6 (Medium, Default Fallback) Claude Opus 5.6 (Low, Default Fallback) Claude Opus 5.6 (Medium, Default Fallback) Claude Opus 5.6 (Max, Default Fallback) Claude Sonnet 5.6 (L",
+          "source": "Artificial Analysis"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026-12-22**\n\n> 今日数据未检测到模型列表、参数或模型状态的直接变更；以下重点来自厂商公告、API 更新及行业评测。\n\n## 新模型与 API 更新\n\n### OpenAI\n\n**GPT-6.2 Cyber 开放受限访问**\nOpenAI 发布面向网络安全的 GPT-6.2 Cyber，重点用于漏洞研究和二进制逆向工程，目前通过 Daybreak Red 提供早期访问。公告未提供其与 GPT-6 Cyber 的性能或价格对比；已有 GPT-6 Cyber 用户应先确认新模型的访问权限，再考虑切换。\n🔗 https://openai.com/index/introducing-gpt-6-2-cyber\n\n**GPT-6.2 Cyber 接入 Responses API**\n获批组织可通过 `v1/responses` 使用 GPT-6.2 Cyber，开展代码与二进制漏洞调查、补丁验证。该更新未提及接口参数变化；使用旧版 GPT-6 Cyber 的团队需核实账号权限和模型可用性。\n🔗 https://developers.openai.com/api/docs/changelog\n\n### Anthropic\n\n**Claude Opus 5.6 与 Sonnet 5.6 发布**\nAnthropic 公布 Opus 5.6 和 Sonnet 5.6；发布信息将 Opus 5.6 定位于长时间运行的智能体编程和知识工作。公告数据未给出两款模型相对 5.5 的上下文窗口或能力对比，开发者评估迁移时应结合自身任务测试。\n🔗 https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n\n**Claude Opus 5.6 上线及价格**\nAPI 模型标识为 `claude-opus-5-6`，输入价格为每百万 token 4 美元，输出为每百万 token 20 美元。模型已覆盖 Claude API、Bedrock、Google Cloud 和 Microsoft Foundry 等渠道；上线说明未提供旧款价格，迁移前需核对目标平台的供应方式与计费。\n🔗 https://platform.claude.com/docs/en/release-notes/overview\n\n## 行业评测与模型表现\n\n### 第三方评测\n\n**Claude Opus 5.6 登顶 Artificial Analysis Intelligence Index**\n评测显示 Opus 5.6 Max 得分 65，较 Opus 5.5 高 10 分；Opus 5.6 Xhigh 得分 62，并称其任务成本约为 Fable 5.2 Max 的 10%。这为高能力、成本敏感型工作负载提供了新的评估依据，但实际成本仍应按具体任务验证。\n🔗 https://artificialanalysis.ai/changelog\n\n**Kimi K3.2 Flash 评测得分 43**\nKimi K3.2 Flash 在 Intelligence Index 得分 43，与 Kimi K3.1 Pro 和 MiniMax-M4 Max 持平，并比 DeepSeek V4.1 Flash 1214 Max 高 5 分。评测称其在智能体知识工作上的表现达到 GPT-6.3 Astra 水平，可纳入相关任务的候选模型对比。\n🔗 https://artificialanalysis.ai/changelog\n\n**GPT-6.3 Astra 新增评测结果**\nArtificial Analysis 新增 GPT-6.3 Astra 的语言模型评测，配置为 Max、默认系统提示词。数据未附具体分数，因此暂不能据此判断其相对其他模型的排名或性能变化。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Opus 5.6 Max 得分 65**\nOpus 5.6 Max、默认回退配置的 Intelligence Index 得分为 65。该数据可与其他推理强度档位横向参考，但来源未说明与 Opus 5.5 同配置的具体差距。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Opus 5.6 Xhigh 得分 62**\nOpus 5.6 Xhigh、默认回退配置得分为 62，低于同系列 Max 的 65。开发者可将不同档位的得分作为选择推理配置的参考，仍需结合延迟和费用测试。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Opus 5.6 High 得分 61**\nOpus 5.6 High、默认回退配置得分为 61，比 Xhigh 低 1 分、比 Max 低 4 分。该结果显示不同推理档位存在分数差异，但数据未提供对应成本或响应速度。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Sonnet 5.6 Xhigh 得分 57**\nSonnet 5.6 Xhigh、默认回退配置得分为 57。该分数低于 Opus 5.6 已公布的 High、Xhigh 和 Max 档位；适合与自身任务基线一同评估，而非仅凭总分选型。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Sonnet 5.6 Low 得分 46**\nSonnet 5.6 Low、默认回退配置得分为 46，是当前所列 Sonnet 5.6 档位中较低的结果。若部署优先考虑较轻量配置，可将该分数作为能力参考，但来源未提供延迟和价格对照。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Sonnet 5.6 High 得分 54**\nSonnet 5.6 High、默认回退配置得分为 54，比 Sonnet 5.6 Low 高 8 分。该档位可用于评估提高推理强度带来的能力收益，实际取舍还需测量成本与响应时间。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Opus 5.6 Medium 得分 59**\nOpus 5.6 Medium、默认回退配置得分为 59，与 Opus 5.6 Low 持平，低于 High、Xhigh 和 Max。若选择中档配置，应结合任务成功率判断其是否能以较低资源消耗满足需求。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Sonnet 5.6 Max 得分 59**\nSonnet 5.6 Max、默认回退配置得分为 59，与 Opus 5.6 Medium 得分相同。该结果提供了 Sonnet 高档配置的能力参考，但数据未包含与 Sonnet 5.5 的逐档对比。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Sonnet 5.6 Medium 得分 49**\nSonnet 5.6 Medium、默认回退配置得分为 49，比 High 低 5 分、比 Max 低 10 分。开发者可据此将 Medium 纳入不同推理强度的测试矩阵，评测分数不等同于具体业务准确率。\n🔗 https://artificialanalysis.ai/changelog\n\n**Claude Opus 5.6 Low 得分 59**\nOpus 5.6 Low、默认回退配置得分为 59，与 Opus 5.6 Medium 相同，低于 High、Xhigh 和 Max。若关注推理配置的成本效益，建议在实际请求量和任务集上对比各档表现。\n🔗 https://artificialanalysis.ai/changelog\n\n**Anthropic 5.6 系列多档位结果集中上线**\nArtificial Analysis 新增 Sonnet 5.6 与 Opus 5.6 多个推理强度档位的表现数据，覆盖 Low、Medium、High、Xhigh 和 Max。该汇总便于开发者按档位建立选型基线，但摘要未提供延迟、价格或完整测试条件。\n🔗 https://artificialanalysis.ai/changelog\n\n## 厂商博客与政策更新\n\n### OpenAI\n\n**OpenAI Voyager 项目启动**\nOpenAI 推出 Voyager，向企业和研究人员开放接触下一阶段 AI 能力的项目，目标是推动长期问题的解决并实现此前难以达成的成果。公告未说明参与门槛、模型规格或 API 接入方式，有意参与者需查看原文了解项目安排。\n🔗 https://openai.com/index/voyager\n\n**GPT-Ada 助力物理学研究**\n两篇预印本介绍了 GPT-Ada 在物理研究中的应用：帮助建模加速膨胀的宇宙，并推动实时模拟标准模型。该信息展示了模型辅助科学研究的案例，但摘要没有提供复现实验所需的接口、提示或性能数据。\n🔗 https://openai.com/index/gpt-ada-physics\n\n**GPT-Ada 用于游戏开发**\nOpenAI 称团队在两周内使用 GPT-Ada 制作了两款游戏：与电影制作人合作改编 CRITTERZ，并从零构建 Bite Size Town。对开发者而言，这是模型参与创意制作和快速原型开发的案例；公告摘要未披露具体工具链或代码生成细节。\n🔗 https://openai.com/index/next-generation-game-development\n\n**Hebbia 使用 GPT-6.3 Astra 减少处理步骤**\n客户案例称，Hebbia 借助 GPT-6.3 Astra 处理交易团队的数字信息，使获得答案所需步骤减少 40%。这提示模型可能帮助缩短资料整合流程，但摘要未提供评测基线、任务量或准确率数据。\n🔗 https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\n\n### Anthropic\n\n**试点限制 AI 自我改进速度**\nAnthropic 发布有关试行 AI 自我改进“速度限制”的政策信息，主题聚焦于控制相关能力发展的节奏。公告摘要未提供具体限制措施或适用范围，开发团队可关注后续政策细节是否影响模型开放与使用条件。\n🔗 https://www.anthropic.com/news/piloting-a-speed-limit\n\n**更新 Claude 宪章**\nAnthropic 宣布更新 Claude 的宪章，涉及其模型行为与开发原则的指导文件。提供的数据没有列出条款差异，因此目前无法判断对 API 输出、拒答策略或既有应用提示词的具体影响。\n🔗 https://www.anthropic.com/news/updating-claudes-constitution\n\n**Anthropic 分享 Claude 对齐方法**\nAnthropic 发布对 Claude 对齐方法的介绍，主题是其当前采取的对齐路线。摘要未提供具体技术变更或 API 行为调整，开发者可将其视为理解模型行为设计背景的参考资料。\n🔗 https://www.anthropic.com/news/aligning-claude\n\n### Google Gemini\n\n**Google 汇总 2026 年 AI 使用技巧**\nGoogle 整理了 70 条面向 Gemini、Gemini Notebook、搜索 AI Mode 和 Google Photos 等产品的提示与使用建议。该内容是应用层技巧汇总，并未报告 Gemini 模型、API 参数或接口变更。\n🔗 https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+}
