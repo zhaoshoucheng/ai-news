@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-24",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-24T05:03:55.889Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "published_at": "2026-12-23T00:00:00.000Z",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-24T05:04:10.353Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-24T05:04:19.110Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n**检测日期：2026 年 12 月 24 日**\n\n## 博客与行业动态\n\n### OpenAI\n**A Sonnet for Another Machine**  \nOpenAI 正在研究 AI 智能体团队出现的意外创造性与社交行为，并探讨这些行为对模型对齐和系统控制的影响。该内容属于研究与行业观察，未报告模型、价格或 API 参数变更。  \n🔗 https://openai.com/index/surprising-agent-behavior-in-eim1\n\n## 模型与 API 状态\n\n- **OpenAI**：本次未检测到新模型、模型下架或参数变更；有上述博客更新。\n- **Anthropic**：本次未检测到模型、参数或 API 变更，也无博客更新。\n- **Google Gemini**：本次未检测到模型、参数或 API 变更，也无博客更新。"
+}
