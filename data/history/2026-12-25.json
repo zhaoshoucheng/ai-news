@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-25",
+  "has_changes": true,
+  "changes": [
+    {
+      "provider": "OpenAI",
+      "detected_at": "2026-12-25T05:04:34.450Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    },
+    {
+      "provider": "Anthropic",
+      "detected_at": "2026-12-25T05:04:43.010Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    },
+    {
+      "provider": "Google Gemini",
+      "detected_at": "2026-12-25T05:04:48.387Z",
+      "has_changes": false,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": []
+    },
+    {
+      "provider": "third_party",
+      "detected_at": "2026-12-25T05:04:50.702Z",
+      "has_changes": true,
+      "new_models": [],
+      "removed_models": [],
+      "changed_models": [],
+      "rss_updates": [
+        {
+          "title": "[Artificial Analysis] DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons Claude Opus 5.6 (m",
+          "url": "https://artificialanalysis.ai/changelog",
+          "published_at": "2026-12-24T00:00:00Z",
+          "summary": "🔔 New article published DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks",
+          "source": "Artificial Analysis"
+        }
+      ]
+    }
+  ],
+  "summary": "# AI 模型与 API 每日变更报告\n\n**检测时间：** 2026-12-25（UTC）\n\n## OpenAI\n今日未检测到新模型、模型移除、参数或 API 变更，也无博客更新。\n\n## Anthropic\n今日未检测到新模型、模型移除、参数或 API 变更，也无博客更新。\n\n## Google Gemini\n今日未检测到新模型、模型移除、参数或 API 变更，也无博客更新。\n\n## 行业动态\n\n**Artificial Analysis：DeepRSI v1.1 评估长时程机器学习研究任务**\nDeepRSI v1.1 面向活跃的真实机器学习研究问题，评估智能体在 48 小时时间跨度内的表现。Claude Opus 5.6（max）取得 1987 Elo，领先 GPT-6.3 Astra（max）193 分，并在 13 项任务中的 7 项得分最高；开发者可将其作为长时程研究型智能体能力的参考，但这不是 API 变更公告。  \n🔗 https://artificialanalysis.ai/changelog"
+}
